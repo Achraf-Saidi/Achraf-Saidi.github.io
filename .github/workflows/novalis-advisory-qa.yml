@@ -1,0 +1,38 @@
+name: Novalis advisory quality
+on:
+  pull_request:
+    paths:
+      - 'novalisai/**'
+      - '.github/workflows/novalis-advisory-qa.yml'
+  push:
+    branches:
+      - novalis-advisory-redesign
+    paths:
+      - 'novalisai/**'
+      - '.github/workflows/novalis-advisory-qa.yml'
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild static pages
+        run: python novalisai/advisory.py
+      - name: Static validation
+        run: python novalisai/qa/advisory-check.py
+      - name: Install browser testing and PDF renderer
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y poppler-utils
+      - name: Browser and PDF checks
+        run: python novalisai/qa/advisory-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: novalis-advisory-visuals
+          path: novalisai/qa/visuals/
