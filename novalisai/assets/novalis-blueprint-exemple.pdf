@@ -1,0 +1,185 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1609 >>
+stream
+0.97 0.965 0.945 rg 0 0 595 842 re f
+0.13 0.24 0.21 rg 0 735 595 107 re f
+1 1 1 rg BT /F1 17 Tf 1 0 0 1 44 800 Tm (NOVALIS AI) Tj ET
+0.82 0.86 0.81 rg BT /F1 10 Tf 1 0 0 1 44 775 Tm (BLUEPRINT / ETUDE DE DEMONSTRATION) Tj ET
+0.13 0.19 0.17 rg BT /F2 32 Tf 1 0 0 1 44 682 Tm (Le traitement des devis) Tj ET
+0.50 0.38 0.28 rg BT /F1 16 Tf 1 0 0 1 44 645 Tm (Dossier de decision / exemple fictif) Tj ET
+0.70 0.72 0.66 RG 44 625 m 551 625 l S
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 590 Tm (PME de services techniques - 20 collaborateurs) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 565 Tm (40 devis par mois - 12 mois d'activite) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 515 Tm (536 heures de travail potentiellement liberees par an) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 490 Tm (6 500 EUR d'investissement initial illustratif) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 465 Tm (12 072 EUR de valeur nette annuelle - scenario central) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 415 Tm (Ce dossier illustre la methode Novalis. L'entreprise, les) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 390 Tm (donnees et les resultats sont entierement fictifs.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 365 Tm (Aucun gain n'a ete mesure chez un client.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 340 Tm (Les montants ne constituent pas une proposition commerciale.) Tj ET
+0.70 0.72 0.66 RG 44 62 m 551 62 l S
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 44 43 Tm (NOVALIS AI  /  EXEMPLE FICTIF - NON CONTRACTUEL) Tj ET
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 510 43 Tm (01 / 5) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1723 >>
+stream
+0.97 0.965 0.945 rg 0 0 595 842 re f
+0.13 0.24 0.21 rg 0 735 595 107 re f
+1 1 1 rg BT /F1 17 Tf 1 0 0 1 44 800 Tm (NOVALIS AI) Tj ET
+0.82 0.86 0.81 rg BT /F1 10 Tf 1 0 0 1 44 775 Tm (BLUEPRINT / ETUDE DE DEMONSTRATION) Tj ET
+0.13 0.19 0.17 rg BT /F2 32 Tf 1 0 0 1 44 682 Tm (01 / Diagnostic) Tj ET
+0.50 0.38 0.28 rg BT /F1 16 Tf 1 0 0 1 44 645 Tm (Observer le processus actuel) Tj ET
+0.70 0.72 0.66 RG 44 625 m 551 625 l S
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 590 Tm (Activite                         Avant       Apres) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 565 Tm (Collecte et ressaisie           20 min      5 min) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 540 Tm (Calcul et document              50 min     10 min) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 515 Tm (Validation humaine              10 min     10 min) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 490 Tm (Envoi et archivage              15 min      3 min) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 465 Tm (TOTAL                           95 min     28 min) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 415 Tm (Hypothese : 67 minutes de travail liberees par dossier.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 390 Tm (Mesurer des dossiers de complexite comparable.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 365 Tm (Distinguer temps actif, attente, erreurs et reprises.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 340 Tm (Documenter les exceptions avant tout changement.) Tj ET
+0.70 0.72 0.66 RG 44 62 m 551 62 l S
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 44 43 Tm (NOVALIS AI  /  EXEMPLE FICTIF - NON CONTRACTUEL) Tj ET
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 510 43 Tm (02 / 5) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1839 >>
+stream
+0.97 0.965 0.945 rg 0 0 595 842 re f
+0.13 0.24 0.21 rg 0 735 595 107 re f
+1 1 1 rg BT /F1 17 Tf 1 0 0 1 44 800 Tm (NOVALIS AI) Tj ET
+0.82 0.86 0.81 rg BT /F1 10 Tf 1 0 0 1 44 775 Tm (BLUEPRINT / ETUDE DE DEMONSTRATION) Tj ET
+0.13 0.19 0.17 rg BT /F2 32 Tf 1 0 0 1 44 682 Tm (02 / Architecture) Tj ET
+0.50 0.38 0.28 rg BT /F1 16 Tf 1 0 0 1 44 645 Tm (Conserver le controle) Tj ET
+0.70 0.72 0.66 RG 44 625 m 551 625 l S
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 590 Tm (1. Demande recue par e-mail ou formulaire) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 565 Tm (2. Donnees structurees et verifiees) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 540 Tm (3. Calcul sur catalogue tarifaire versionne) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 515 Tm (4. Generation d'un brouillon) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 490 Tm (5. Validation humaine obligatoire) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 465 Tm (6. Envoi, archivage et suivi) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 415 Tm (Choix technologiques a comparer :) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 390 Tm (A. Configurer les outils actuels : adoption plus simple.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 365 Tm (B. Connecter les outils : tester API et reprise sur erreur.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 340 Tm (C. Extension specifique : verifier le cout de maintenance.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 315 Tm (D. Remplacement : analyser migration et formation.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 290 Tm (Priorite proposee : tester A et B avant tout remplacement.) Tj ET
+0.70 0.72 0.66 RG 44 62 m 551 62 l S
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 44 43 Tm (NOVALIS AI  /  EXEMPLE FICTIF - NON CONTRACTUEL) Tj ET
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 510 43 Tm (03 / 5) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 2126 >>
+stream
+0.97 0.965 0.945 rg 0 0 595 842 re f
+0.13 0.24 0.21 rg 0 735 595 107 re f
+1 1 1 rg BT /F1 17 Tf 1 0 0 1 44 800 Tm (NOVALIS AI) Tj ET
+0.82 0.86 0.81 rg BT /F1 10 Tf 1 0 0 1 44 775 Tm (BLUEPRINT / ETUDE DE DEMONSTRATION) Tj ET
+0.13 0.19 0.17 rg BT /F2 32 Tf 1 0 0 1 44 682 Tm (03 / Economie) Tj ET
+0.50 0.38 0.28 rg BT /F1 16 Tf 1 0 0 1 44 645 Tm (Comparer trois scenarios) Tj ET
+0.70 0.72 0.66 RG 44 625 m 551 625 l S
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 590 Tm (40 x 67 / 60 x 12 = 536 heures/an.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 565 Tm (Cout horaire charge : 45 EUR. Valeur maximale : 24 120 EUR.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 540 Tm (Investissement : 6 500 EUR \(audit 2 500 + integration 4 000\).) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 515 Tm (Couts recurrents : 2 400 EUR/an. Montants hors TVA.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 465 Tm (Scenario              Prudent       Central       Favorable) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 440 Tm (Temps valorise            30%           60%             85%) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 415 Tm (Valeur annuelle         7 236        14 472          20 502) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 390 Tm (Valeur nette/an         4 836        12 072          18 102) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 365 Tm (Retour simple \(mois\)     16,1           6,5             4,3) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 315 Tm (Calcul du retour : 12 x investissement / valeur nette.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 290 Tm (Central sur 3 ans : 3 x 12 072 - 6 500 = 29 716 EUR.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 265 Tm (Hypotheses stables, sans actualisation ni montee en charge.) Tj ET
+0.13 0.19 0.17 rg BT /F3 10.6 Tf 1 0 0 1 44 240 Tm (La capacite liberee n'est pas une economie de tresorerie.) Tj ET
+0.70 0.72 0.66 RG 44 62 m 551 62 l S
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 44 43 Tm (NOVALIS AI  /  EXEMPLE FICTIF - NON CONTRACTUEL) Tj ET
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 510 43 Tm (04 / 5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 1948 >>
+stream
+0.97 0.965 0.945 rg 0 0 595 842 re f
+0.13 0.24 0.21 rg 0 735 595 107 re f
+1 1 1 rg BT /F1 17 Tf 1 0 0 1 44 800 Tm (NOVALIS AI) Tj ET
+0.82 0.86 0.81 rg BT /F1 10 Tf 1 0 0 1 44 775 Tm (BLUEPRINT / ETUDE DE DEMONSTRATION) Tj ET
+0.13 0.19 0.17 rg BT /F2 32 Tf 1 0 0 1 44 682 Tm (04 / Feuille de route) Tj ET
+0.50 0.38 0.28 rg BT /F1 16 Tf 1 0 0 1 44 645 Tm (Tester avant de generaliser) Tj ET
+0.70 0.72 0.66 RG 44 625 m 551 625 l S
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 590 Tm (S1-S2 : mesure de reference \(direction + equipe devis\).) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 565 Tm (S3-S4 : prototype limite \(integrateur + referent metier\).) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 540 Tm (S5-S6 : pilote sur 20 dossiers comparables.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 515 Tm (S7-S8 : decision et deploiement sous conditions.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 465 Tm (Indicateurs : temps median et 90e percentile, corrections,) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 440 Tm (delai de reponse, cout d'exploitation, taux d'utilisation.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 415 Tm (Controle apres 30 et 90 jours.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 365 Tm (Risques : tarifs obsoletes, droits excessifs, indisponibilite.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 340 Tm (Garde-fous : versionnement, acces minimaux, procedure manuelle.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 290 Tm (Decision illustrative : autoriser un pilote limite.) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 265 Tm (Generaliser uniquement si les benefices sont verifies) Tj ET
+0.13 0.19 0.17 rg BT /F1 12 Tf 1 0 0 1 44 240 Tm (et la qualite du travail est maintenue.) Tj ET
+0.70 0.72 0.66 RG 44 62 m 551 62 l S
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 44 43 Tm (NOVALIS AI  /  EXEMPLE FICTIF - NON CONTRACTUEL) Tj ET
+0.13 0.19 0.17 rg BT /F1 9 Tf 1 0 0 1 510 43 Tm (05 / 5) Tj ET
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000142 00000 n 
+0000000212 00000 n 
+0000000284 00000 n 
+0000000352 00000 n 
+0000000498 00000 n 
+0000002158 00000 n 
+0000002304 00000 n 
+0000004078 00000 n 
+0000004226 00000 n 
+0000006117 00000 n 
+0000006265 00000 n 
+0000008443 00000 n 
+0000008591 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+10591
+%%EOF
