@@ -9,6 +9,7 @@ def render_advisory(site_url):
     translations = json.loads((ROOT / "advisory-copy.json").read_text(encoding="utf-8"))
     config = json.loads((ROOT / "advisory-config.json").read_text(encoding="utf-8"))
     intake = json.loads((ROOT / "advisory-intake.json").read_text(encoding="utf-8"))
+    signature = json.loads((ROOT / "signature-copy.json").read_text(encoding="utf-8"))
     for lang in translations:
         if len(translations[lang]) != len(translations["fr"]):
             raise ValueError(f"Incomplete translation: {lang}")
@@ -26,6 +27,9 @@ def render_advisory(site_url):
         form = intake[lang]["form"].replace("__PREFIX__", prefix)
         client_data = {"premium": intake[lang]["premium"], "runtime_config": prefix + "runtime-config.json", "tracking_path": prefix + lang + "/suivi/"}
         values.update(INTAKE=form, INTAKE_DATA=json.dumps(client_data, ensure_ascii=False).replace("<", "\\u003c"), TRACK_LINK=esc(intake[lang]["track"]))
+        values.update({f"S{i}":esc(s) for i,s in enumerate(signature[lang])})
+        costs = [3500,5000,4500,3000,6500,22000]
+        values["ATLAS_PROJECTS"] = "".join(f'<div class="atlas-project" data-atlas-project="{chr(65+i)}"><span>{chr(65+i)}</span><span>{esc(signature[lang][30+i])}</span><span class="project-cost">{costs[i]:,} € <b class="project-status">–</b></span></div>'.replace(",", " ") for i in range(6))
         result = re.sub(r"\{\{([A-Z0-9_]+)\}\}", lambda m: values[m[1]], template)
         if "{{" in result:
             raise ValueError("Unresolved advisory template placeholder")
