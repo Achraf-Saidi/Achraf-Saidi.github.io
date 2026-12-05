@@ -45,7 +45,7 @@ def build(output,site_url,api_origin=None,portal_url=None):
             content_path.write_text(json.dumps(content,ensure_ascii=False,indent=2))
         subprocess.run([sys.executable,str(checkout/'build.py'),'--site-url',site_url],check=True)
         output.mkdir(parents=True)
-        for name in ['index.html','sitemap.xml','blueprint-exemple.html']:
+        for name in ['index.html','sitemap.xml','blueprint-exemple.html','atlas.html']:
             shutil.copy2(checkout/name,output/name)
         for language in ['fr','en','nl','de']:
             for file in (checkout/language).rglob('*.html'):

@@ -1,6 +1,6 @@
-# Novalis AI — Advisory edition
+# Novalis AI — Conseil & ingénierie
 
-The public entry point now focuses on operational performance, technology strategy and AI advisory. The Novalis Blueprint is the signature engagement, followed by optional implementation. No fixed public tariff or unverifiable client outcomes are advertised.
+The public homepage presents three complementary engagements: advisory, integration of existing tools and bespoke engineering. It restores the original unique-business brand, presents the Novalis Blueprint and shows an explicitly illustrative client workspace based on documented Novalis OS features. No fixed public tariff or unverifiable client outcomes are advertised. The decision optimizer is now an optional French technical annex at `atlas.html`; the commercial homepage contains no sliders.
 
 ## Build and preview
 
@@ -10,15 +10,15 @@ python3 qa/advisory-check.py
 python3 -m http.server 8080
 ```
 
-Open http://localhost:8080/ from the novalisai directory. The new landing pages are rendered from `advisory-template.html`, `advisory-copy.json`, `advisory-config.json`, `advisory-intake.json` and `advisory.py`. For landing pages alone: `python3 advisory.py`. Use `--site-url https://www.novalisai.com` when preparing the production copy. Canonicals and language alternatives are generated accordingly. The legacy pages and applications remain in place, including the legal pages, demos and Novalis OS.
+Open http://localhost:8080/ from the novalisai directory. The new landing pages are rendered from `advisory-template.html`, `advisory-copy.json`, `advisory-config.json`, `advisory-intake.json`, `studio-copy.json` and `advisory.py`. For landing pages alone: `python3 advisory.py`. Use `--site-url https://www.novalisai.com` when preparing the production copy. Canonicals and language alternatives are generated accordingly. The legacy pages and applications remain in place, including the legal pages, demos and Novalis OS.
 
-The freely accessible French demonstration `blueprint-exemple.html` and its five-page PDF contain synthetic data, not a client engagement. Update the web report and PDF together if their assumptions change.
+The freely accessible French demonstration `blueprint-exemple.html` and its eleven-page PDF contain synthetic data, not a client engagement. Update the web report and PDF together if their assumptions change.
 
 The advisory home reuses the established multilingual intake, private request tracking and optional one-hour booking slots. The production API configuration determines availability; on the GitHub preview the email and phone links remain available. No request is marked as received before server acknowledgement. The backend and Novalis OS are unchanged.
 
 ## Validation
 
-The new GitHub workflow builds the advisory landing pages, checks local links, translations, inputs and PDF structure, runs browser checks at 320/390/768/1440 pixels, and produces PNG artifacts for manual review. Previous legacy UI tests target the old home page and should not be used as evidence for the new home page. Before merging, inspect CI results and screenshots.
+The new GitHub workflow builds the advisory landing pages, checks local links, translations, absence of homepage sliders, balanced service cards and PDF structure, runs browser checks at 320/390/768/1440 pixels, and produces PNG artifacts for manual review. Previous legacy UI tests target the old home page and should not be used as evidence for the new home page. Before merging, inspect CI results and screenshots.
 
 ## Deployment
 
