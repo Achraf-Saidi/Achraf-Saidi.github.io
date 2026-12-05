@@ -8,6 +8,7 @@ def render_advisory(site_url):
     template = (ROOT / "advisory-template.html").read_text(encoding="utf-8")
     translations = json.loads((ROOT / "advisory-copy.json").read_text(encoding="utf-8"))
     config = json.loads((ROOT / "advisory-config.json").read_text(encoding="utf-8"))
+    intake = json.loads((ROOT / "advisory-intake.json").read_text(encoding="utf-8"))
     for lang in translations:
         if len(translations[lang]) != len(translations["fr"]):
             raise ValueError(f"Incomplete translation: {lang}")
@@ -22,6 +23,9 @@ def render_advisory(site_url):
         links = "".join(f'<a href="{prefix}{l}/" lang="{l}" hreflang="{l}"' + (' aria-current="page"' if l == lang else '') + f'>{l.upper()}</a>' for l in translations)
         values = {f"T{i}":esc(s) for i,s in enumerate(translations[lang])}
         values.update(LANG=lang, PREFIX=prefix, LOCALE=locale, DESCRIPTION=esc(description), HOURS_LABEL=esc(hours), NAVLABEL=esc(nav), FOOTLABEL=esc(foot), REPORT_LINK=esc(report), REPORT_NOTE=esc(note), TITLE=esc(translations[lang][0]), CANONICAL=esc(canonical), ALTERNATES=alternates, LANG_LINKS=links)
+        form = intake[lang]["form"].replace("__PREFIX__", prefix)
+        client_data = {"premium": intake[lang]["premium"], "runtime_config": prefix + "runtime-config.json", "tracking_path": prefix + lang + "/suivi/"}
+        values.update(INTAKE=form, INTAKE_DATA=json.dumps(client_data, ensure_ascii=False).replace("<", "\\u003c"), TRACK_LINK=esc(intake[lang]["track"]))
         result = re.sub(r"\{\{([A-Z0-9_]+)\}\}", lambda m: values[m[1]], template)
         if "{{" in result:
             raise ValueError("Unresolved advisory template placeholder")
