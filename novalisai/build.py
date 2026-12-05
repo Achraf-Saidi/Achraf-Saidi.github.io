@@ -124,7 +124,7 @@ def render(content,lang,site_url,root_page=False):
  return result
 
 def main():
- parser=argparse.ArgumentParser();parser.add_argument('--site-url',default='https://achraf-saidi.github.io/novalisai');args=parser.parse_args();url=args.site_url.rstrip('/');parsed=urlparse(url)
+ parser=argparse.ArgumentParser();parser.add_argument('--site-url',default='https://achraf-saidi.github.io/novalisai');parser.add_argument('--legacy-home',action='store_true',help='Render historical home only for legacy regression tests');args=parser.parse_args();url=args.site_url.rstrip('/');parsed=urlparse(url)
  if parsed.scheme!='https' or not parsed.netloc or parsed.query or parsed.fragment:parser.error('Expected a public HTTPS URL without query or fragment')
  content=json.loads((ROOT/'content.json').read_text());keys=set(content['fr'])
  for lang in LANGUAGES:
@@ -132,7 +132,7 @@ def main():
   (ROOT/lang).mkdir(exist_ok=True);(ROOT/lang/'index.html').write_text(render(content,lang,url))
  (ROOT/'index.html').write_text(render(content,'fr',url,True))
  page_urls=list(dict.fromkeys(write_pages(content,url)+write_ultimate_pages(content,url)+write_showcase_pages(url)+write_premium_pages(url)+write_engineering_pages(P,url)))
- page_urls.extend(render_advisory(url))
+ if not args.legacy_home:page_urls.extend(render_advisory(url))
  urls='<url><loc>'+url+'/</loc></url>'+''.join(f'<url><loc>{url}/{l}/</loc></url>' for l in LANGUAGES)+''.join(f'<url><loc>{v}</loc></url>' for v in page_urls)
  (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls+'</urlset>\n')
  print('Generated FR, EN, NL, DE and French home page.')
