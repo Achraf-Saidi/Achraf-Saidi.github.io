@@ -45,7 +45,7 @@ def build(output,site_url,api_origin=None,portal_url=None):
             content_path.write_text(json.dumps(content,ensure_ascii=False,indent=2))
         subprocess.run([sys.executable,str(checkout/'build.py'),'--site-url',site_url],check=True)
         output.mkdir(parents=True)
-        for name in ['index.html','sitemap.xml']:
+        for name in ['index.html','sitemap.xml','blueprint-exemple.html']:
             shutil.copy2(checkout/name,output/name)
         for language in ['fr','en','nl','de']:
             for file in (checkout/language).rglob('*.html'):
@@ -55,7 +55,7 @@ def build(output,site_url,api_origin=None,portal_url=None):
         assets=output/'assets'
         assets.mkdir()
         for asset in (checkout/'assets').iterdir():
-            if asset.is_file() and asset.suffix in {'.css','.js','.webp','.png','.woff2','.svg','.txt','.jpg'}:
+            if asset.is_file() and asset.suffix in {'.css','.js','.webp','.png','.woff2','.svg','.txt','.jpg','.pdf'}:
                 shutil.copy2(asset,assets/asset.name)
         (output/'runtime-config.json').write_text(json.dumps({'api_origin':api_origin,'portal_url':portal_url},indent=2)+'\n')
         (output/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+site_url+'/sitemap.xml\n')
