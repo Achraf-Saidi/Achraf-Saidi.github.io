@@ -1,5 +1,5 @@
 """Render the advisory landing pages without changing the historical tools or portal."""
-import json, re, html
+import json, re, html, math
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 
@@ -9,7 +9,19 @@ def render_advisory(site_url):
     translations = json.loads((ROOT / "advisory-copy.json").read_text(encoding="utf-8"))
     config = json.loads((ROOT / "advisory-config.json").read_text(encoding="utf-8"))
     intake = json.loads((ROOT / "advisory-intake.json").read_text(encoding="utf-8"))
-    signature = json.loads((ROOT / "signature-copy.json").read_text(encoding="utf-8"))
+    studio = json.loads((ROOT / "studio-copy.json").read_text(encoding="utf-8"))
+    def art_paths(cx, cy, scale, count):
+        paths = []
+        for i in range(count):
+            points = []
+            phase = i / count * 2 * math.pi
+            for j in range(201):
+                t = j / 200 * 2 * math.pi
+                x = cx + scale * (0.74 * math.sin(t + phase) + 0.26 * math.sin(3*t-phase))
+                y = cy + scale * (0.74 * math.cos(2*t+phase) + 0.26 * math.cos(t-phase))
+                points.append(f"{x:.2f} {y:.2f}")
+            paths.append('<path d="M' + "L".join(points) + 'Z" opacity=".65"/>')
+        return "".join(paths)
     for lang in translations:
         if len(translations[lang]) != len(translations["fr"]):
             raise ValueError(f"Incomplete translation: {lang}")
@@ -27,16 +39,15 @@ def render_advisory(site_url):
         form = intake[lang]["form"].replace("__PREFIX__", prefix)
         client_data = {"premium": intake[lang]["premium"], "runtime_config": prefix + "runtime-config.json", "tracking_path": prefix + lang + "/suivi/"}
         values.update(INTAKE=form, INTAKE_DATA=json.dumps(client_data, ensure_ascii=False).replace("<", "\\u003c"), TRACK_LINK=esc(intake[lang]["track"]))
-        values.update({f"S{i}":esc(s) for i,s in enumerate(signature[lang])})
-        costs = [3500,5000,4500,3000,6500,22000]
-        values["ATLAS_PROJECTS"] = "".join(f'<div class="atlas-project" data-atlas-project="{chr(65+i)}"><span>{chr(65+i)}</span><span>{esc(signature[lang][30+i])}</span><span class="project-cost">{costs[i]:,} € <b class="project-status">–</b></span></div>'.replace(",", " ") for i in range(6))
+        values.update({f"U{i}":esc(s) for i,s in enumerate(studio[lang])})
+        values.update(ART_PATHS=art_paths(320,295,205,27), FOLIO_PATHS=art_paths(110,85,72,16))
         result = re.sub(r"\{\{([A-Z0-9_]+)\}\}", lambda m: values[m[1]], template)
         if "{{" in result:
             raise ValueError("Unresolved advisory template placeholder")
         path = ROOT / "index.html" if root else ROOT / lang / "index.html"
         path.parent.mkdir(exist_ok=True)
         path.write_text(result, encoding="utf-8")
-    return [site_url + "/blueprint-exemple.html"]
+    return [site_url + "/blueprint-exemple.html", site_url + "/atlas.html"]
 
 if __name__ == "__main__":
     import argparse
