@@ -6,3 +6,10 @@
 @media(max-width:540px){.header .shell{flex-wrap:wrap;padding:9px 0;min-height:0;gap:8px}.header-end{gap:6px;flex-wrap:wrap;justify-content:flex-end}.header .logo{width:105px}.header .cta{font-size:11px;gap:5px;padding:8px;min-height:36px}.language-switch{font-size:10px;gap:0}.language-switch a{padding:4px 3px}.hero h1{font-size:clamp(43px,12vw,63px)}.hero .intro{font-size:16px}.actions{gap:9px}.actions .cta{width:100%;text-align:center}.report-foot{font-size:9px}.paper-stage{min-height:340px}.report .meta{font-size:8px}.result strong{font-size:36px}.flow div{font-size:12px}.footer .shell{align-items:flex-start}.footer nav{gap:10px}}
 @media(max-width:360px){.header .shell{justify-content:center}.header-end{justify-content:center}.header .logo{width:100px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Intrinsic sizing: long compound words in the German locale must wrap. */
+.hero>*,.section-head>*,.example>*,.contact>*,.grid3>*,.steps>*,.deliverables>*{min-width:0}
+h1,h2,h3,p,summary,.cta,.tile,.report-foot,.flow>div>span{overflow-wrap:anywhere}
+.header-end{min-width:0;max-width:100%}.header .cta{white-space:normal;text-align:center}.actions>*{max-width:100%}.report{min-width:0}
+@media(max-width:540px){.hero h1{max-width:100%}.header .shell{justify-content:space-between}.header-end{flex-shrink:1}.header .cta{max-width:175px}.flow strong{white-space:normal;text-align:right}.calc label{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.calc output{float:none;flex-shrink:0}}
+@media(max-width:360px){.header .shell{justify-content:center}.header-end{justify-content:center;width:100%}.header .cta{max-width:150px}}
