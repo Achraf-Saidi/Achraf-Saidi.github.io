@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 5 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] >>
+<< /Type /Pages /Count 11 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R] >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -18,322 +18,644 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 3127 >>
+<< /Length 2347 >>
 stream
-.973 .969 .953 rg 0 0 595 842 re f
-.137 .243 .216 rg 0 773 595 69 re f
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
 1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
-1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   \311TUDE DE D\311MONSTRATION) Tj ET
-.125 .17 .155 rg BT /F2 31 Tf 1 0 0 1 44 724 Tm (Repenser le traitement des devis) Tj ET
-.50 .376 .286 rg BT /F1 12 Tf 1 0 0 1 44 696 Tm (Une \351tude cibl\351e pour une PME de services techniques) Tj ET
-.75 .79 .74 RG .7 w 44 678 m 551 678 l S
-.75 .79 .74 RG .7 w 44 52 m 551 52 l S
-.50 .376 .286 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (01 / 05) Tj ET
-.125 .17 .155 rg BT /F1 12 Tf 1 0 0 1 44 646 Tm (Entreprise fictive de 20 collaborateurs, 40 devis par mois.) Tj ET
-.125 .17 .155 rg BT /F1 12 Tf 1 0 0 1 44 627 Tm (Une mission illustrant la fa\347on dont Novalis \351tudie un processus,) Tj ET
-.125 .17 .155 rg BT /F1 12 Tf 1 0 0 1 44 608 Tm (compare les options et construit un dossier de d\351cision.) Tj ET
-.902 .922 .887 rg 44 481 163 86 re f
-.137 .243 .216 rg BT /F2 24 Tf 1 0 0 1 56 528 Tm (536 h) Tj ET
-.125 .17 .155 rg BT /F1 9 Tf 1 0 0 1 56 502 Tm (Capacit\351 lib\351r\351e / an) Tj ET
-.902 .922 .887 rg 216 481 163 86 re f
-.137 .243 .216 rg BT /F2 24 Tf 1 0 0 1 228 528 Tm (6 500 \200) Tj ET
-.125 .17 .155 rg BT /F1 9 Tf 1 0 0 1 228 502 Tm (Investissement illustratif) Tj ET
-.902 .922 .887 rg 388 481 163 86 re f
-.137 .243 .216 rg BT /F2 24 Tf 1 0 0 1 400 528 Tm (12 072 \200) Tj ET
-.125 .17 .155 rg BT /F1 9 Tf 1 0 0 1 400 502 Tm (Valeur nette annuelle) Tj ET
-.50 .376 .286 rg BT /F3 9 Tf 1 0 0 1 44 438 Tm (LE PRINCIPE) Tj ET
-.137 .243 .216 rg 44 348 155 63 re f
-1 1 1 rg BT /F3 12 Tf 1 0 0 1 56 386 Tm (Observer) Tj ET
-1 1 1 rg BT /F1 11 Tf 1 0 0 1 56 366 Tm (95 min) Tj ET
-.75 .79 .74 RG .7 w 199 379 m 216 379 l S
-.137 .243 .216 rg 216 348 155 63 re f
-1 1 1 rg BT /F3 12 Tf 1 0 0 1 228 386 Tm (Concevoir) Tj ET
-1 1 1 rg BT /F1 11 Tf 1 0 0 1 228 366 Tm (28 min) Tj ET
-.75 .79 .74 RG .7 w 371 379 m 388 379 l S
-.137 .243 .216 rg 388 348 155 63 re f
-1 1 1 rg BT /F3 12 Tf 1 0 0 1 400 386 Tm (V\351rifier) Tj ET
-1 1 1 rg BT /F1 11 Tf 1 0 0 1 400 366 Tm (Pilote) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 312 Tm (La capacit\351 lib\351r\351e ne constitue pas automatiquement une \351conomie) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 296 Tm (de tr\351sorerie. La valeur nette indiqu\351e correspond au sc\351nario central,) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 280 Tm (apr\350s charges r\351currentes, mais avant d\351duction de l\222investissement.) Tj ET
-.902 .922 .887 rg 44 131 507 88 re f
-.137 .243 .216 rg BT /F3 12 Tf 1 0 0 1 58 197 Tm (Un cas enti\350rement fictif) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 176 Tm (L\222entreprise, les volumes, les co\373ts, les dur\351es et les r\351sultats sont) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 161 Tm (synth\351tiques. Aucun gain n\222a \351t\351 observ\351 chez un client. Les montants) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 146 Tm (ne constituent pas une proposition commerciale Novalis.) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (Arbitrer la transformation) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Dossier de d\351cision \267 PME de services techniques \267 32 collaborateurs) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (01 / 11) Tj ET
+.10 .17 .15 rg BT /F1 12 Tf 1 0 0 1 44 646 Tm (Un portefeuille de six initiatives technologiques et organisationnelles.) Tj ET
+.10 .17 .15 rg BT /F1 12 Tf 1 0 0 1 44 627 Tm (Une enveloppe d\222investissement de 16 000 \200. Un horizon de trois ans.) Tj ET
+.10 .17 .15 rg BT /F1 12 Tf 1 0 0 1 44 608 Tm (La d\351cision : choisir les projets ensemble, puis v\351rifier les hypoth\350ses.) Tj ET
+.09 .18 .16 rg 44 413 507 148 re f
+1 1 1 rg BT /F3 11 Tf 1 0 0 1 62 532 Tm (VAN \311CONOMIQUE / SC\311NARIO CENTRAL) Tj ET
+1 1 1 rg BT /F2 55 Tf 1 0 0 1 62 470 Tm (37 460 \200) Tj ET
+1 1 1 rg BT /F1 12 Tf 1 0 0 1 64 436 Tm (Portefeuille A + B + C + D) Tj ET
+.89 .92 .88 rg 44 307 163 78 re f
+.10 .17 .15 rg BT /F2 23 Tf 1 0 0 1 54 352 Tm (1 040 h) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 54 327 Tm (Capacit\351 annuelle) Tj ET
+.89 .92 .88 rg 216 307 163 78 re f
+.10 .17 .15 rg BT /F2 23 Tf 1 0 0 1 226 352 Tm (16 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 226 327 Tm (Investissement) Tj ET
+.89 .92 .88 rg 388 307 163 78 re f
+.10 .17 .15 rg BT /F2 23 Tf 1 0 0 1 398 352 Tm (24 780 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 398 327 Tm (Valeur nette/an) Tj ET
+.89 .92 .88 rg 44 169 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 238 Tm (Note de lecture) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 217 Tm (Toutes les donn\351es, co\373ts et r\351sultats sont synth\351tiques. Aucun gain) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 202 Tm (n\222a \351t\351 observ\351 chez un client. La valeur de capacit\351 lib\351r\351e ne constitue) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 187 Tm (pas automatiquement une \351conomie de tr\351sorerie.) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3899 >>
+<< /Length 2658 >>
 stream
-.973 .969 .953 rg 0 0 595 842 re f
-.137 .243 .216 rg 0 773 595 69 re f
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
 1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
-1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   \311TUDE DE D\311MONSTRATION) Tj ET
-.125 .17 .155 rg BT /F2 31 Tf 1 0 0 1 44 724 Tm (01 / Diagnostic) Tj ET
-.50 .376 .286 rg BT /F1 12 Tf 1 0 0 1 44 696 Tm (Comprendre le processus avant de le modifier) Tj ET
-.75 .79 .74 RG .7 w 44 678 m 551 678 l S
-.75 .79 .74 RG .7 w 44 52 m 551 52 l S
-.50 .376 .286 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (02 / 05) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 649 Tm (Le sc\351nario suppose une demande re\347ue par e-mail, des donn\351es) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 632 Tm (ressaisies dans un tableur, puis un devis pr\351par\351 et valid\351 s\351par\351ment.) Tj ET
-.137 .243 .216 rg 44 573 507 26 re f
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 52 582 Tm (Activit\351) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 244 582 Tm (Avant) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 308 582 Tm (Apr\350s) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 372 582 Tm (Am\351lioration) Tj ET
-.902 .922 .887 rg 44 540 507 30 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 550 Tm (Collecte et ressaisie) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 244 550 Tm (20 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 308 550 Tm (5 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 372 550 Tm (Champs normalis\351s) Tj ET
-.75 .79 .74 RG .7 w 44 539 m 551 539 l S
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 519 Tm (Calcul et document) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 244 519 Tm (50 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 308 519 Tm (10 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 372 519 Tm (Catalogue + mod\350le) Tj ET
-.75 .79 .74 RG .7 w 44 508 m 551 508 l S
-.902 .922 .887 rg 44 478 507 30 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 488 Tm (Validation humaine) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 244 488 Tm (10 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 308 488 Tm (10 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 372 488 Tm (Contr\364le conserv\351) Tj ET
-.75 .79 .74 RG .7 w 44 477 m 551 477 l S
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 457 Tm (Envoi et archivage) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 244 457 Tm (15 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 308 457 Tm (3 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 372 457 Tm (Flux apr\350s validation) Tj ET
-.75 .79 .74 RG .7 w 44 446 m 551 446 l S
-.902 .922 .887 rg 44 416 507 30 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 426 Tm (TOTAL) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 244 426 Tm (95 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 308 426 Tm (28 min) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 372 426 Tm (67 min lib\351r\351es) Tj ET
-.75 .79 .74 RG .7 w 44 415 m 551 415 l S
-.50 .376 .286 rg BT /F3 9 Tf 1 0 0 1 44 365 Tm (TEMPS DE TRAVAIL PAR DOSSIER) Tj ET
-.125 .17 .155 rg BT /F3 11 Tf 1 0 0 1 44 330 Tm (Avant) Tj ET
-.137 .243 .216 rg 116 319 390 16 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 514 323 Tm (95 min) Tj ET
-.125 .17 .155 rg BT /F3 11 Tf 1 0 0 1 44 294 Tm (Apr\350s) Tj ET
-.902 .922 .887 rg 116 283 390 16 re f
-.50 .376 .286 rg 116 283 114.94736842105263 16 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 514 287 Tm (28 min) Tj ET
-.902 .922 .887 rg 44 148 507 88 re f
-.137 .243 .216 rg BT /F3 12 Tf 1 0 0 1 58 214 Tm (Ce que nous mesurerions en mission r\351elle) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 193 Tm (Chronom\351trer des dossiers de complexit\351 comparable. S\351parer temps) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 178 Tm (actif, attentes, corrections et reprises. Documenter les exceptions) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 163 Tm (et \351tablir une r\351f\351rence de qualit\351 avant toute automatisation.) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (01 / D\351cision) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Conserver l\222ERP et investir dans quatre initiatives compl\351mentaires) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (02 / 11) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 646 Tm (La direction n\222a pas besoin d\222une liste d\222outils suppl\351mentaires.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 628 Tm (Elle doit savoir quels projets financer, dans quel ordre et sous quelles) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 610 Tm (conditions les poursuivre. Le remplacement ERP d\351passe l\222enveloppe.) Tj ET
+.89 .92 .88 rg 44 513 507 66 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 56 562 Tm (A / SOCLE) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 177 561 Tm (R\351f\351rentiel de donn\351es) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 177 540 Tm (Identifiants clients, tarifs, droits et sources de v\351rit\351.) Tj ET
+.89 .92 .88 rg 44 431 507 66 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 56 480 Tm (B / VENTE) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 177 479 Tm (Devis et offres) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 177 458 Tm (R\351duire les ressaisies, conserver l\222accord humain.) Tj ET
+.89 .92 .88 rg 44 349 507 66 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 56 398 Tm (C / FINANCE) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 177 397 Tm (Facturation) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 177 376 Tm (Pr\351parer les donn\351es et pr\351venir les doublons.) Tj ET
+.89 .92 .88 rg 44 267 507 66 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 56 316 Tm (D / PILOTAGE) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 177 315 Tm (Reporting) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 177 294 Tm (Produire les indicateurs \340 partir de donn\351es contr\364l\351es.) Tj ET
+.89 .92 .88 rg 44 108 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 177 Tm (D\351cision demand\351e) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 156 Tm (Valider un cadrage limit\351 et une mesure de r\351f\351rence, puis engager) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 141 Tm (les projets progressivement. Le budget n\222est pas une autorisation) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 126 Tm (de d\351penser sans contr\364le.) Tj ET
 endstream
 endobj
 10 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 4071 >>
+<< /Length 3512 >>
 stream
-.973 .969 .953 rg 0 0 595 842 re f
-.137 .243 .216 rg 0 773 595 69 re f
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
 1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
-1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   \311TUDE DE D\311MONSTRATION) Tj ET
-.125 .17 .155 rg BT /F2 31 Tf 1 0 0 1 44 724 Tm (02 / Architecture) Tj ET
-.50 .376 .286 rg BT /F1 12 Tf 1 0 0 1 44 696 Tm (Conserver les outils utiles et le contr\364le humain) Tj ET
-.75 .79 .74 RG .7 w 44 678 m 551 678 l S
-.75 .79 .74 RG .7 w 44 52 m 551 52 l S
-.50 .376 .286 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (03 / 05) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 648 Tm (L\222objectif est de supprimer les ressaisies inutiles sans perdre la ma\356trise) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 631 Tm (du prix ni l\222accord du responsable. Le devis reste un brouillon jusqu\222\340) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 614 Tm (la validation.) Tj ET
-.902 .922 .887 rg 44 508 95 60 re f
-.125 .17 .155 rg BT /F3 11 Tf 1 0 0 1 51 545 Tm (Demande) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 51 526 Tm (E-mail / formulaire) Tj ET
-.75 .79 .74 RG .7 w 139 537 m 147 537 l S
-.902 .922 .887 rg 147 508 95 60 re f
-.125 .17 .155 rg BT /F3 11 Tf 1 0 0 1 154 545 Tm (Donn\351es) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 154 526 Tm (Champs v\351rifi\351s) Tj ET
-.75 .79 .74 RG .7 w 242 537 m 250 537 l S
-.902 .922 .887 rg 250 508 95 60 re f
-.125 .17 .155 rg BT /F3 11 Tf 1 0 0 1 257 545 Tm (Calcul) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 257 526 Tm (Catalogue valid\351) Tj ET
-.75 .79 .74 RG .7 w 345 537 m 353 537 l S
-.137 .243 .216 rg 353 508 95 60 re f
-1 1 1 rg BT /F3 11 Tf 1 0 0 1 360 545 Tm (Validation) Tj ET
-1 1 1 rg BT /F1 8 Tf 1 0 0 1 360 526 Tm (Contr\364le humain) Tj ET
-.75 .79 .74 RG .7 w 448 537 m 456 537 l S
-.902 .922 .887 rg 456 508 95 60 re f
-.125 .17 .155 rg BT /F3 11 Tf 1 0 0 1 463 545 Tm (Envoi) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 463 526 Tm (Archive et suivi) Tj ET
-.50 .376 .286 rg BT /F3 9 Tf 1 0 0 1 44 463 Tm (QUATRE OPTIONS \300 COMPARER) Tj ET
-.137 .243 .216 rg 44 422 507 26 re f
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 52 431 Tm (Option) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 243 431 Tm (Avantage) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 403 431 Tm (Condition / limite) Tj ET
-.902 .922 .887 rg 44 389 507 35 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 399 Tm (Configurer l\222existant) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 243 399 Tm (Adoption plus simple) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 403 399 Tm (V\351rifier licences et donn\351es) Tj ET
-.75 .79 .74 RG .7 w 44 388 m 551 388 l S
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 363 Tm (Connecter les outils) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 243 363 Tm (Moins de ressaisies) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 403 363 Tm (Tester API et reprise) Tj ET
-.75 .79 .74 RG .7 w 44 352 m 551 352 l S
-.902 .922 .887 rg 44 317 507 35 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 327 Tm (D\351velopper une extension) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 243 327 Tm (Logique m\351tier sp\351cifique) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 403 327 Tm (\311valuer maintenance) Tj ET
-.75 .79 .74 RG .7 w 44 316 m 551 316 l S
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 291 Tm (Remplacer l\222ensemble) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 243 291 Tm (Architecture unifi\351e) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 403 291 Tm (Migration et formation) Tj ET
-.75 .79 .74 RG .7 w 44 280 m 551 280 l S
-.902 .922 .887 rg 44 141 507 88 re f
-.137 .243 .216 rg BT /F3 12 Tf 1 0 0 1 58 207 Tm (D\351cision propos\351e dans cet exemple) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 186 Tm (Tester d\222abord la configuration et l\222int\351gration des outils en place.) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 171 Tm (Ne choisir un \351diteur qu\222apr\350s avoir v\351rifi\351 les contraintes techniques,) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 156 Tm (la s\351curit\351 et les co\373ts complets.) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (02 / Observation) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Remplacer les hypoth\350ses par des donn\351es v\351rifiables) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (03 / 11) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 648 Tm (Aucune mesure r\351elle n\222a \351t\351 collect\351e dans ce dossier. Le protocole) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 631 Tm (ci-dessous indique ce qui serait v\351rifi\351 avant le choix final.) Tj ET
+.09 .18 .16 rg 44 576 507 26 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 51 585 Tm (\311l\351ment) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 194 585 Tm (\311chantillon pr\351vu) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 387 585 Tm (Crit\350re) Tj ET
+.89 .92 .88 rg 44 543 507 42 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 553 Tm (Devis) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 194 553 Tm (30 dossiers / 4 utilisateurs) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 387 553 Tm (M\351diane, P90, reprises) Tj ET
+.76 .79 .74 RG .7 w 44 542 m 551 542 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 510 Tm (Facturation) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 194 510 Tm (30 factures / journal d\222\351carts) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 387 510 Tm (Pas de double comptage) Tj ET
+.76 .79 .74 RG .7 w 44 499 m 551 499 l S
+.89 .92 .88 rg 44 457 507 42 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 467 Tm (Reporting) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 194 467 Tm (4 cycles / entretiens) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 387 467 Tm (Production vs validation) Tj ET
+.76 .79 .74 RG .7 w 44 456 m 551 456 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 424 Tm (Documents) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 194 424 Tm (20 demandes autoris\351es) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 387 424 Tm (Disponibilit\351 / droits) Tj ET
+.76 .79 .74 RG .7 w 44 413 m 551 413 l S
+.89 .92 .88 rg 44 371 507 42 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 381 Tm (Architecture) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 194 381 Tm (Inventaire / API / licences) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 387 381 Tm (Sources de v\351rit\351) Tj ET
+.76 .79 .74 RG .7 w 44 370 m 551 370 l S
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 319 Tm (R\310GLES DE MESURE) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 290 Tm (1. Comparer les dossiers selon leur complexit\351 et leurs exceptions.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 269 Tm (2. Distinguer temps actif, temps d\222attente, erreurs et reprises.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 248 Tm (3. V\351rifier volumes, co\373ts et qualit\351 avec les responsables m\351tiers.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 227 Tm (4. R\351concilier les gains partag\351s afin de ne les compter qu\222une fois.) Tj ET
+.89 .92 .88 rg 44 84 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 153 Tm (Condition de passage) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 132 Tm (Ne pas engager l\222int\351gration tant que les hypoth\350ses les plus sensibles) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 117 Tm (n\222ont pas \351t\351 confirm\351es par le terrain.) Tj ET
 endstream
 endobj
 12 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4152 >>
+<< /Length 3675 >>
 stream
-.973 .969 .953 rg 0 0 595 842 re f
-.137 .243 .216 rg 0 773 595 69 re f
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
 1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
-1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   \311TUDE DE D\311MONSTRATION) Tj ET
-.125 .17 .155 rg BT /F2 31 Tf 1 0 0 1 44 724 Tm (03 / \311conomie) Tj ET
-.50 .376 .286 rg BT /F1 12 Tf 1 0 0 1 44 696 Tm (Trois sc\351narios pour d\351cider en connaissance de cause) Tj ET
-.75 .79 .74 RG .7 w 44 678 m 551 678 l S
-.75 .79 .74 RG .7 w 44 52 m 551 52 l S
-.50 .376 .286 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (04 / 05) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 648 Tm (40 devis \327 67 min / 60 \327 12 mois = 536 heures/an.) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 631 Tm (Co\373t horaire charg\351 suppos\351 : 45 \200. Valeur maximale : 24 120 \200/an.) Tj ET
-.125 .17 .155 rg BT /F1 11 Tf 1 0 0 1 44 614 Tm (Investissement : 6 500 \200 ; co\373ts r\351currents : 2 400 \200/an. Hors TVA.) Tj ET
-.137 .243 .216 rg 44 565 507 26 re f
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 52 574 Tm (Sc\351nario) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 254 574 Tm (Prudent) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 358 574 Tm (Central) Tj ET
-1 1 1 rg BT /F3 10 Tf 1 0 0 1 456 574 Tm (Favorable) Tj ET
-.902 .922 .887 rg 44 532 507 27 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 542 Tm (Part du temps valoris\351e) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 254 542 Tm (30 %) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 358 542 Tm (60 %) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 456 542 Tm (85 %) Tj ET
-.75 .79 .74 RG .7 w 44 531 m 551 531 l S
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 514 Tm (Valeur annuelle) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 254 514 Tm (7 236 \200) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 358 514 Tm (14 472 \200) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 456 514 Tm (20 502 \200) Tj ET
-.75 .79 .74 RG .7 w 44 503 m 551 503 l S
-.902 .922 .887 rg 44 476 507 27 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 486 Tm (Valeur nette annuelle) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 254 486 Tm (4 836 \200) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 358 486 Tm (12 072 \200) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 456 486 Tm (18 102 \200) Tj ET
-.75 .79 .74 RG .7 w 44 475 m 551 475 l S
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 52 458 Tm (Retour simple) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 254 458 Tm (16,1 mois) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 358 458 Tm (6,5 mois) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 456 458 Tm (4,3 mois) Tj ET
-.75 .79 .74 RG .7 w 44 447 m 551 447 l S
-.50 .376 .286 rg BT /F3 9 Tf 1 0 0 1 44 405 Tm (VALEUR NETTE ANNUELLE) Tj ET
-.125 .17 .155 rg BT /F3 10 Tf 1 0 0 1 44 376 Tm (Prudent) Tj ET
-.902 .922 .887 rg 126 371 350 14 re f
-.137 .243 .216 rg 126 371 93.50348027842227 14 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 485 375 Tm (4 836 \200) Tj ET
-.125 .17 .155 rg BT /F3 10 Tf 1 0 0 1 44 340 Tm (Central) Tj ET
-.902 .922 .887 rg 126 335 350 14 re f
-.50 .376 .286 rg 126 335 233.41067285382832 14 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 485 339 Tm (12 072 \200) Tj ET
-.125 .17 .155 rg BT /F3 10 Tf 1 0 0 1 44 304 Tm (Favorable) Tj ET
-.902 .922 .887 rg 126 299 350 14 re f
-.137 .243 .216 rg 126 299 350 14 re f
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 485 303 Tm (18 102 \200) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 241 Tm (Retour simple : 12 \327 investissement / valeur nette annuelle.) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 225 Tm (Sc\351nario central sur trois ans : 3 \327 12 072 - 6 500 = 29 716 \200.) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 209 Tm (Hypoth\350ses stables, sans actualisation ni d\351lai de mont\351e en charge.) Tj ET
-.902 .922 .887 rg 44 78 507 88 re f
-.137 .243 .216 rg BT /F3 12 Tf 1 0 0 1 58 144 Tm (Limite importante) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 123 Tm (La valeur de la capacit\351 lib\351r\351e d\351pend de son utilisation effective.) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 108 Tm (Elle n\222est pas assimilable \340 une \351conomie de tr\351sorerie garantie.) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (03 / Cartographie) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Quatre flux de travail et leurs gains th\351oriques) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (04 / 11) Tj ET
+.09 .18 .16 rg 44 627 507 26 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 51 636 Tm (Flux) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 215 636 Tm (Vol./mois) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 302 636 Tm (Avant) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 382 636 Tm (Cible) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 472 636 Tm (h/an) Tj ET
+.89 .92 .88 rg 44 594 507 34 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 604 Tm (Devis) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 215 604 Tm (40) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 302 604 Tm (95 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 382 604 Tm (28 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 472 604 Tm (536) Tj ET
+.76 .79 .74 RG .7 w 44 593 m 551 593 l S
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 569 Tm (Facturation) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 215 569 Tm (120) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 302 569 Tm (20 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 382 569 Tm (8 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 472 569 Tm (288) Tj ET
+.76 .79 .74 RG .7 w 44 558 m 551 558 l S
+.89 .92 .88 rg 44 524 507 34 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 534 Tm (Reporting) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 215 534 Tm (6) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 302 534 Tm (240 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 382 534 Tm (60 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 472 534 Tm (216) Tj ET
+.76 .79 .74 RG .7 w 44 523 m 551 523 l S
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 499 Tm (Documents) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 215 499 Tm (100) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 302 499 Tm (25 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 382 499 Tm (7 min) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 472 499 Tm (360) Tj ET
+.76 .79 .74 RG .7 w 44 488 m 551 488 l S
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 438 Tm (CAPACIT\311 ANNUELLE TH\311ORIQUE) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 404 Tm (Devis) Tj ET
+.89 .92 .88 rg 138 398 340 17 re f
+.62 .46 .31 rg 138 398 340 17 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 490 402 Tm (536 h) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 360 Tm (Facturation) Tj ET
+.89 .92 .88 rg 138 354 340 17 re f
+.09 .18 .16 rg 138 354 182.6865671641791 17 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 490 358 Tm (288 h) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 316 Tm (Reporting) Tj ET
+.89 .92 .88 rg 138 310 340 17 re f
+.09 .18 .16 rg 138 310 137.01492537313433 17 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 490 314 Tm (216 h) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 272 Tm (Documents) Tj ET
+.89 .92 .88 rg 138 266 340 17 re f
+.09 .18 .16 rg 138 266 228.3582089552239 17 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 490 270 Tm (360 h) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 200 Tm (Calcul : volume mensuel \327 minutes lib\351r\351es / 60 \327 12 mois.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 182 Tm (Les flux sont suppos\351s disjoints. Un remplacement ERP englobe) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 164 Tm (les trois premiers flux, plut\364t que de s\222ajouter \340 eux.) Tj ET
 endstream
 endobj
 14 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
 endobj
 15 0 obj
-<< /Length 3134 >>
+<< /Length 4463 >>
 stream
-.973 .969 .953 rg 0 0 595 842 re f
-.137 .243 .216 rg 0 773 595 69 re f
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
 1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
-1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   \311TUDE DE D\311MONSTRATION) Tj ET
-.125 .17 .155 rg BT /F2 31 Tf 1 0 0 1 44 724 Tm (04 / Feuille de route) Tj ET
-.50 .376 .286 rg BT /F1 12 Tf 1 0 0 1 44 696 Tm (Tester avant de g\351n\351raliser) Tj ET
-.75 .79 .74 RG .7 w 44 678 m 551 678 l S
-.75 .79 .74 RG .7 w 44 52 m 551 52 l S
-.50 .376 .286 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
-.125 .17 .155 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (05 / 05) Tj ET
-.137 .243 .216 rg 44 606 75 55 re f
-1 1 1 rg BT /F3 13 Tf 1 0 0 1 55 638 Tm (S1\226S2) Tj ET
-.137 .243 .216 rg BT /F3 14 Tf 1 0 0 1 137 644 Tm (Mesure de r\351f\351rence) Tj ET
-.125 .17 .155 rg BT /F1 9 Tf 1 0 0 1 137 625 Tm (\311chantillon repr\351sentatif, donn\351es et exceptions document\351es.) Tj ET
-.75 .79 .74 RG .7 w 137 611 m 551 611 l S
-.137 .243 .216 rg 44 531 75 55 re f
-1 1 1 rg BT /F3 13 Tf 1 0 0 1 55 563 Tm (S3\226S4) Tj ET
-.137 .243 .216 rg BT /F3 14 Tf 1 0 0 1 137 569 Tm (Prototype limit\351) Tj ET
-.125 .17 .155 rg BT /F1 9 Tf 1 0 0 1 137 550 Tm (Tarifs, droits, journalisation et reprise sur erreur v\351rifi\351s.) Tj ET
-.75 .79 .74 RG .7 w 137 536 m 551 536 l S
-.137 .243 .216 rg 44 456 75 55 re f
-1 1 1 rg BT /F3 13 Tf 1 0 0 1 55 488 Tm (S5\226S6) Tj ET
-.137 .243 .216 rg BT /F3 14 Tf 1 0 0 1 137 494 Tm (Pilote) Tj ET
-.125 .17 .155 rg BT /F1 9 Tf 1 0 0 1 137 475 Tm (20 dossiers comparables, qualit\351 maintenue, aucune erreur critique.) Tj ET
-.75 .79 .74 RG .7 w 137 461 m 551 461 l S
-.137 .243 .216 rg 44 381 75 55 re f
-1 1 1 rg BT /F3 13 Tf 1 0 0 1 55 413 Tm (S7\226S8) Tj ET
-.137 .243 .216 rg BT /F3 14 Tf 1 0 0 1 137 419 Tm (D\351cision et d\351ploiement) Tj ET
-.125 .17 .155 rg BT /F1 9 Tf 1 0 0 1 137 400 Tm (Gains observ\351s suffisants, formation et proc\351dure de secours.) Tj ET
-.75 .79 .74 RG .7 w 137 386 m 551 386 l S
-.50 .376 .286 rg BT /F3 9 Tf 1 0 0 1 44 319 Tm (INDICATEURS ET GARDE-FOUS) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 292 Tm (Temps m\351dian et 90e percentile, corrections apr\350s validation, d\351lai) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 276 Tm (de r\351ponse, co\373t d\222exploitation et taux d\222utilisation. Nouvelle mesure) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 260 Tm (\340 30 et 90 jours, sur des dossiers de complexit\351 similaire.) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 226 Tm (Tarifs versionn\351s, acc\350s minimaux, conservation des donn\351es convenue) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 44 210 Tm (et proc\351dure manuelle en cas d\222indisponibilit\351.) Tj ET
-.902 .922 .887 rg 44 78 507 88 re f
-.137 .243 .216 rg BT /F3 12 Tf 1 0 0 1 58 144 Tm (D\351cision illustr\351e) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 123 Tm (Autoriser un pilote limit\351 apr\350s validation des hypoth\350ses et des outils.) Tj ET
-.125 .17 .155 rg BT /F1 10 Tf 1 0 0 1 58 108 Tm (G\351n\351raliser uniquement si les b\351n\351fices sont v\351rifi\351s et la qualit\351 maintenue.) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (04 / Initiatives) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Comparer les co\373ts, les gains et les d\351pendances) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (05 / 11) Tj ET
+.09 .18 .16 rg 44 627 507 26 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 51 636 Tm (ID / Initiative) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 197 636 Tm (Initial) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 287 636 Tm (Annuel) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 372 636 Tm (h/an) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 430 636 Tm (Pr\351requis) Tj ET
+.89 .92 .88 rg 44 594 507 36 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 604 Tm (A R\351f\351rentiel) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 197 604 Tm (3 500 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 287 604 Tm (600 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 372 604 Tm (0) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 430 604 Tm (\226) Tj ET
+.76 .79 .74 RG .7 w 44 593 m 551 593 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 567 Tm (B Devis) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 197 567 Tm (5 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 287 567 Tm (1 200 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 372 567 Tm (536) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 430 567 Tm (A) Tj ET
+.76 .79 .74 RG .7 w 44 556 m 551 556 l S
+.89 .92 .88 rg 44 520 507 36 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 530 Tm (C Facturation) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 197 530 Tm (4 500 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 287 530 Tm (900 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 372 530 Tm (288) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 430 530 Tm (A) Tj ET
+.76 .79 .74 RG .7 w 44 519 m 551 519 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 493 Tm (D Reporting) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 197 493 Tm (3 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 287 493 Tm (600 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 372 493 Tm (216) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 430 493 Tm (A) Tj ET
+.76 .79 .74 RG .7 w 44 482 m 551 482 l S
+.89 .92 .88 rg 44 446 507 36 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 456 Tm (E Documents) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 197 456 Tm (6 500 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 287 456 Tm (1 800 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 372 456 Tm (360) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 430 456 Tm (A) Tj ET
+.76 .79 .74 RG .7 w 44 445 m 551 445 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 419 Tm (F ERP) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 197 419 Tm (22 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 287 419 Tm (4 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 372 419 Tm (1 040) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 430 419 Tm (A ; exclut B/C/D) Tj ET
+.76 .79 .74 RG .7 w 44 408 m 551 408 l S
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 357 Tm (D\311PENDANCES) Tj ET
+.09 .18 .16 rg 44 296 507 43 re f
+1 1 1 rg BT /F3 12 Tf 1 0 0 1 59 312 Tm (A  /  R\311F\311RENTIEL COMMUN) Tj ET
+.89 .92 .88 rg 44 232 95 40 re f
+.10 .17 .15 rg BT /F3 9 Tf 1 0 0 1 51 248 Tm (B / Devis) Tj ET
+.76 .79 .74 RG .7 w 91 272 m 91 296 l S
+.89 .92 .88 rg 147 232 95 40 re f
+.10 .17 .15 rg BT /F3 9 Tf 1 0 0 1 154 248 Tm (C / Factures) Tj ET
+.76 .79 .74 RG .7 w 194 272 m 194 296 l S
+.89 .92 .88 rg 250 232 95 40 re f
+.10 .17 .15 rg BT /F3 9 Tf 1 0 0 1 257 248 Tm (D / Pilotage) Tj ET
+.76 .79 .74 RG .7 w 297 272 m 297 296 l S
+.89 .92 .88 rg 353 232 95 40 re f
+.10 .17 .15 rg BT /F3 9 Tf 1 0 0 1 360 248 Tm (E / Documents) Tj ET
+.76 .79 .74 RG .7 w 400 272 m 400 296 l S
+.89 .92 .88 rg 456 232 95 40 re f
+.10 .17 .15 rg BT /F3 9 Tf 1 0 0 1 463 248 Tm (F / ERP) Tj ET
+.76 .79 .74 RG .7 w 503 272 m 503 296 l S
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 44 193 Tm (A ne g\351n\350re aucun gain autonome ; il rend les autres projets possibles.) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 44 177 Tm (F est incompatible avec B, C et D. Les co\373ts initiaux et r\351currents) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 44 161 Tm (sont synth\351tiques et incluent int\351gration, formation et exploitation.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 2790 >>
+stream
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
+1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (05 / Architecture) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (S\351parer donn\351es, r\350gles m\351tier et interfaces) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (06 / 11) Tj ET
+.89 .92 .88 rg 44 583 507 63 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 56 630 Tm (01 / CANAUX) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 56 605 Tm (Messagerie) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 222 605 Tm (Interface m\351tier) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 388 605 Tm (Documents) Tj ET
+.89 .92 .88 rg 44 506 507 63 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 56 553 Tm (02 / ORCHESTRATION) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 56 528 Tm (Contr\364le des entr\351es) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 222 528 Tm (R\350gles m\351tier) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 388 528 Tm (Journal) Tj ET
+.09 .18 .16 rg 44 429 507 63 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 56 476 Tm (03 / SOCLE) Tj ET
+1 1 1 rg BT /F3 11 Tf 1 0 0 1 56 451 Tm (Clients) Tj ET
+1 1 1 rg BT /F3 11 Tf 1 0 0 1 222 451 Tm (Tarifs versionn\351s) Tj ET
+1 1 1 rg BT /F3 11 Tf 1 0 0 1 388 451 Tm (Droits et traces) Tj ET
+.89 .92 .88 rg 44 352 507 63 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 56 399 Tm (04 / SORTIES) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 56 374 Tm (Devis valid\351) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 222 374 Tm (Factures contr\364l\351es) Tj ET
+.10 .17 .15 rg BT /F3 11 Tf 1 0 0 1 388 374 Tm (Indicateurs) Tj ET
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 310 Tm (CRIT\310RES DE CHOIX DES OUTILS) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 281 Tm (Configuration : v\351rifier fonctions, licences et export.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 262 Tm (Orchestration : tester les API, les reprises et la journalisation.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 243 Tm (Extension : justifier la maintenance et la logique m\351tier.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 224 Tm (ERP : d\351montrer une impasse technique et un budget compatible.) Tj ET
+.89 .92 .88 rg 44 80 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 149 Tm (Contr\364le humain) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 128 Tm (Aucun devis ou montant n\222est envoy\351 sans validation. Les traitements) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 113 Tm (doivent \352tre tra\347ables, idempotents et r\351versibles.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 3848 >>
+stream
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
+1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (06 / Mod\350le \351conomique) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Une fonction de d\351cision explicite et reproductible) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (07 / 11) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 648 Tm (VAN = \226 I + somme des flux \351conomiques actualis\351s sur 3 ans.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 629 Tm (Flux\(t\) = 45 \200 \327 H \327 taux de valorisation \327 mont\351e en charge\(t\) \226 C.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 610 Tm (I : initial ; H : heures/an ; C : co\373t annuel ; actualisation : 8 %.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 591 Tm (Mont\351e en charge : 60 % en ann\351e 1, 100 % en ann\351es 2 et 3.) Tj ET
+.09 .18 .16 rg 44 527 507 26 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 51 536 Tm (Portefeuille) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 218 536 Tm (Initial) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 337 536 Tm (h/an) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 428 536 Tm (VAN centrale) Tj ET
+.89 .92 .88 rg 44 494 507 31 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 504 Tm (A+B+C+D) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 218 504 Tm (16 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 337 504 Tm (1 040) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 428 504 Tm (37 460 \200) Tj ET
+.76 .79 .74 RG .7 w 44 493 m 551 493 l S
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 472 Tm (A+B+C) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 218 472 Tm (13 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 337 472 Tm (824) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 428 472 Tm (29 137 \200) Tj ET
+.76 .79 .74 RG .7 w 44 461 m 551 461 l S
+.89 .92 .88 rg 44 430 507 31 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 440 Tm (A+B+E) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 218 440 Tm (15 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 337 440 Tm (896) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 428 440 Tm (29 108 \200) Tj ET
+.76 .79 .74 RG .7 w 44 429 m 551 429 l S
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 51 408 Tm (A+B+D) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 218 408 Tm (11 500 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 337 408 Tm (752) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 428 408 Tm (27 120 \200) Tj ET
+.76 .79 .74 RG .7 w 44 397 m 551 397 l S
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 365 Tm (VALEUR CUMULATIVE ACTUALIS\311E) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 337 Tm (T0) Tj ET
+.89 .92 .88 rg 95 333 360 13 re f
+.62 .46 .31 rg 95 333 153.76401494927924 13 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 467 337 Tm (-16 000 \200) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 304 Tm (Y1) Tj ET
+.89 .92 .88 rg 95 300 360 13 re f
+.62 .46 .31 rg 95 300 33.213027229044314 13 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 467 304 Tm (-3 456 \200) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 271 Tm (Y2) Tj ET
+.89 .92 .88 rg 95 267 360 13 re f
+.09 .18 .16 rg 95 267 170.95675387079552 13 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 467 271 Tm (17 789 \200) Tj ET
+.10 .17 .15 rg BT /F3 10 Tf 1 0 0 1 44 238 Tm (Y3) Tj ET
+.89 .92 .88 rg 95 234 360 13 re f
+.09 .18 .16 rg 95 234 360 13 re f
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 467 238 Tm (37 460 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 44 188 Tm (Les flux \351conomiques avant actualisation sont 13 548 \200, 24 780 \200) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 44 171 Tm (et 24 780 \200. Ils ne correspondent pas \340 des encaissements garantis.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 3666 >>
+stream
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
+1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (07 / Sensibilit\351) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Tester la robustesse de la d\351cision) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (08 / 11) Tj ET
+.89 .92 .88 rg 44 550 163 88 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 54 614 Tm (VALORISATION 30 %) Tj ET
+.10 .17 .15 rg BT /F2 22 Tf 1 0 0 1 54 574 Tm (6 478 \200) Tj ET
+.09 .18 .16 rg 216 550 163 88 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 226 614 Tm (VALORISATION 60 %) Tj ET
+1 1 1 rg BT /F2 22 Tf 1 0 0 1 226 574 Tm (37 460 \200) Tj ET
+.89 .92 .88 rg 388 550 163 88 re f
+.62 .46 .31 rg BT /F3 9 Tf 1 0 0 1 398 614 Tm (VALORISATION 85 %) Tj ET
+.10 .17 .15 rg BT /F2 22 Tf 1 0 0 1 398 574 Tm (63 279 \200) Tj ET
+.09 .18 .16 rg 44 491 507 26 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 51 500 Tm (Budget) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 182 500 Tm (Choix) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 325 500 Tm (Investissement) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 437 500 Tm (VAN centrale) Tj ET
+.89 .92 .88 rg 44 458 507 35 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 468 Tm (8 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 182 468 Tm (A+C) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 325 468 Tm (8 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 437 468 Tm (5 294 \200) Tj ET
+.76 .79 .74 RG .7 w 44 457 m 551 457 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 432 Tm (12 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 182 432 Tm (A+B+D) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 325 432 Tm (11 500 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 437 432 Tm (27 120 \200) Tj ET
+.76 .79 .74 RG .7 w 44 421 m 551 421 l S
+.89 .92 .88 rg 44 386 507 35 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 396 Tm (16 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 182 396 Tm (A+B+C+D) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 325 396 Tm (16 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 437 396 Tm (37 460 \200) Tj ET
+.76 .79 .74 RG .7 w 44 385 m 551 385 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 360 Tm (22 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 182 360 Tm (A+B+C+E) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 325 360 Tm (19 500 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 437 360 Tm (39 448 \200) Tj ET
+.76 .79 .74 RG .7 w 44 349 m 551 349 l S
+.89 .92 .88 rg 44 314 507 35 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 324 Tm (30 000 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 182 324 Tm (A+B+C+D+E) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 325 324 Tm (22 500 \200) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 437 324 Tm (47 771 \200) Tj ET
+.76 .79 .74 RG .7 w 44 313 m 551 313 l S
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 266 Tm (Les sc\351narios ne sont pas des probabilit\351s. Ils font varier la part de) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 249 Tm (capacit\351 valoris\351e, sous des co\373ts, volumes et gains constants.) Tj ET
+.89 .92 .88 rg 44 119 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 188 Tm (Un budget sup\351rieur ne doit pas \352tre enti\350rement d\351pens\351) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 167 Tm (Le mod\350le privil\351gie le portefeuille dont la valeur est maximale.) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 152 Tm (Le remplacement ERP n\222est pas retenu sous ces hypoth\350ses.) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 2620 >>
+stream
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
+1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (08 / Feuille de route) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Douze semaines, avec des portes de d\351cision) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (09 / 11) Tj ET
+.09 .18 .16 rg 44 595 83 56 re f
+1 1 1 rg BT /F3 12 Tf 1 0 0 1 54 628 Tm (S01\22602) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 145 633 Tm (Mesurer / cadrer) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 145 613 Tm (Valider volumes, co\373ts, acc\350s et propri\351taires de processus.) Tj ET
+.76 .79 .74 RG .7 w 145 600 m 551 600 l S
+.09 .18 .16 rg 44 518 83 56 re f
+1 1 1 rg BT /F3 12 Tf 1 0 0 1 54 551 Tm (S03\22604) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 145 556 Tm (Socle A) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 145 536 Tm (Nettoyer les identifiants, valider les droits et sources.) Tj ET
+.76 .79 .74 RG .7 w 145 523 m 551 523 l S
+.09 .18 .16 rg 44 441 83 56 re f
+1 1 1 rg BT /F3 12 Tf 1 0 0 1 54 474 Tm (S05\22607) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 145 479 Tm (Pilote B) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 145 459 Tm (20 dossiers comparables, contr\364le des tarifs et exceptions.) Tj ET
+.76 .79 .74 RG .7 w 145 446 m 551 446 l S
+.09 .18 .16 rg 44 364 83 56 re f
+1 1 1 rg BT /F3 12 Tf 1 0 0 1 54 397 Tm (S08\22610) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 145 402 Tm (C et D) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 145 382 Tm (Int\351gration progressive apr\350s validation du socle.) Tj ET
+.76 .79 .74 RG .7 w 145 369 m 551 369 l S
+.09 .18 .16 rg 44 287 83 56 re f
+1 1 1 rg BT /F3 12 Tf 1 0 0 1 54 320 Tm (S11\22612) Tj ET
+.10 .17 .15 rg BT /F3 14 Tf 1 0 0 1 145 325 Tm (D\351cider / g\351n\351raliser) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 145 305 Tm (Confirmer qualit\351, capacit\351, co\373ts ; former les \351quipes.) Tj ET
+.76 .79 .74 RG .7 w 145 292 m 551 292 l S
+.89 .92 .88 rg 44 129 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 198 Tm (Arr\352ter ou poursuivre) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 177 Tm (Suspendre si les co\373ts, la qualit\351 ou les risques divergent du cadrage.) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 162 Tm (Mesurer \340 nouveau \340 30 et 90 jours apr\350s la mise en service.) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 25 0 R >>
+endobj
+25 0 obj
+<< /Length 3215 >>
+stream
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
+1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (09 / Gouvernance) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (La d\351cision et le contr\364le restent dans l\222entreprise) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (10 / 11) Tj ET
+.09 .18 .16 rg 44 627 507 26 re f
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 51 636 Tm (Risque) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 202 636 Tm (Garde-fou) Tj ET
+1 1 1 rg BT /F3 9 Tf 1 0 0 1 436 636 Tm (Responsable) Tj ET
+.89 .92 .88 rg 44 594 507 41 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 604 Tm (Tarif erron\351) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 202 604 Tm (Versionner / validation humaine) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 436 604 Tm (Commercial) Tj ET
+.76 .79 .74 RG .7 w 44 593 m 551 593 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 562 Tm (Doublon facture) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 202 562 Tm (Cl\351 unique / rapprochement) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 436 562 Tm (Finance) Tj ET
+.76 .79 .74 RG .7 w 44 551 m 551 551 l S
+.89 .92 .88 rg 44 510 507 41 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 520 Tm (Acc\350s excessifs) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 202 520 Tm (Moindre privil\350ge / revue) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 436 520 Tm (S\351curit\351) Tj ET
+.76 .79 .74 RG .7 w 44 509 m 551 509 l S
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 478 Tm (Erreur IA) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 202 478 Tm (Sources / abstention / revue) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 436 478 Tm (M\351tier) Tj ET
+.76 .79 .74 RG .7 w 44 467 m 551 467 l S
+.89 .92 .88 rg 44 426 507 41 re f
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 51 436 Tm (Adoption faible) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 202 436 Tm (Formation / proc\351dure manuelle) Tj ET
+.10 .17 .15 rg BT /F1 9 Tf 1 0 0 1 436 436 Tm (Op\351rations) Tj ET
+.76 .79 .74 RG .7 w 44 425 m 551 425 l S
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 363 Tm (MESURES DE SUCC\310S) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 334 Tm (Temps m\351dian et P90 ; taux de corrections ; co\373t r\351el ; taux d\222usage.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 315 Tm (Documenter la r\351affectation de la capacit\351 lib\351r\351e et distinguer) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 296 Tm (les b\351n\351fices \351conomiques des d\351penses effectivement r\351duites.) Tj ET
+.89 .92 .88 rg 44 145 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 214 Tm (Confidentialit\351 et conformit\351) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 193 Tm (V\351rifier les droits, les transferts de donn\351es, les contrats et licences) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 178 Tm (dans le contexte r\351el. Aucun diagnostic juridique ni certification) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 163 Tm (de s\351curit\351 n\222est revendiqu\351.) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 27 0 R >>
+endobj
+27 0 obj
+<< /Length 2757 >>
+stream
+.97 .96 .93 rg 0 0 595 842 re f
+.09 .18 .16 rg 0 770 595 72 re f
+1 1 1 rg BT /F3 16 Tf 1 0 0 1 44 805 Tm (NOVALIS AI) Tj ET
+1 1 1 rg BT /F1 9 Tf 1 0 0 1 44 786 Tm (BLUEPRINT   /   001   /   \311TUDE DE D\311MONSTRATION) Tj ET
+.10 .17 .15 rg BT /F2 28 Tf 1 0 0 1 44 724 Tm (10 / Annexe technique) Tj ET
+.62 .46 .31 rg BT /F1 12 Tf 1 0 0 1 44 695 Tm (Un mod\350le exact pour les six initiatives du cas) Tj ET
+.76 .79 .74 RG .7 w 44 678 m 551 678 l S
+.76 .79 .74 RG .7 w 44 52 m 551 52 l S
+.62 .46 .31 rg BT /F1 8 Tf 1 0 0 1 44 33 Tm (NOVALIS AI  /  EXEMPLE FICTIF \226 NON CONTRACTUEL) Tj ET
+.10 .17 .15 rg BT /F1 8 Tf 1 0 0 1 510 33 Tm (11 / 11) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 648 Tm (Variables binaires xA \340 xF. Maximiser la VAN du portefeuille.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 629 Tm (Contraintes : somme des co\373ts initiaux <= budget ; xj <= xA) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 610 Tm (pour j = B,C,D,E,F ; xF + xj <= 1 pour j = B,C,D.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 591 Tm (Les co\373ts et les heures sont suppos\351s additifs sans double comptage.) Tj ET
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 539 Tm (ALGORITHME) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 510 Tm (1. \311num\351rer les 64 sous-ensembles de six projets.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 488 Tm (2. \311liminer ceux qui violent une d\351pendance, une exclusion ou le budget.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 466 Tm (3. Calculer les trois flux et leur valeur actualis\351e.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 444 Tm (4. Retenir la VAN maximale, y compris le portefeuille vide.) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 422 Tm (5. \300 \351galit\351, retenir l\222investissement initial le plus faible.) Tj ET
+.62 .46 .31 rg BT /F3 10 Tf 1 0 0 1 44 377 Tm (LIMITES) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 349 Tm (Pas de distribution probabiliste, de corr\351lation des incertitudes,) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 330 Tm (d\222imp\364ts, de financement, de valeur terminale ni de contraintes de) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 311 Tm (capacit\351 d\351taill\351es. Un portefeuille plus grand demanderait un solveur) Tj ET
+.10 .17 .15 rg BT /F1 11 Tf 1 0 0 1 44 292 Tm (entier et une mod\351lisation des risques et calendriers plus riche.) Tj ET
+.89 .92 .88 rg 44 144 507 91 re f
+.09 .18 .16 rg BT /F3 12 Tf 1 0 0 1 58 213 Tm (Le mod\350le est consultable sur la vitrine) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 192 Tm (L\222Atlas interactif utilise les m\352mes donn\351es et la m\352me fonction objectif.) Tj ET
+.10 .17 .15 rg BT /F1 10 Tf 1 0 0 1 58 177 Tm (Les montants affich\351s sont arrondis ; les calculs internes ne le sont pas.) Tj ET
 endstream
 endobj
 xref
-0 16
+0 28
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000142 00000 n 
-0000000239 00000 n 
-0000000338 00000 n 
-0000000440 00000 n 
-0000000586 00000 n 
-0000003764 00000 n 
-0000003910 00000 n 
-0000007860 00000 n 
-0000008008 00000 n 
-0000012131 00000 n 
-0000012279 00000 n 
-0000016483 00000 n 
-0000016631 00000 n 
+0000000185 00000 n 
+0000000282 00000 n 
+0000000381 00000 n 
+0000000483 00000 n 
+0000000629 00000 n 
+0000003027 00000 n 
+0000003173 00000 n 
+0000005882 00000 n 
+0000006030 00000 n 
+0000009594 00000 n 
+0000009742 00000 n 
+0000013469 00000 n 
+0000013617 00000 n 
+0000018132 00000 n 
+0000018280 00000 n 
+0000021122 00000 n 
+0000021270 00000 n 
+0000025170 00000 n 
+0000025318 00000 n 
+0000029036 00000 n 
+0000029184 00000 n 
+0000031856 00000 n 
+0000032004 00000 n 
+0000035271 00000 n 
+0000035419 00000 n 
 trailer
-<< /Size 16 /Root 1 0 R >>
+<< /Size 28 /Root 1 0 R >>
 startxref
-19817
+38228
 %%EOF
