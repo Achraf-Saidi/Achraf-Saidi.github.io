@@ -39,6 +39,6 @@ offset=int(re.search(rb"startxref\s+(\d+)",pdf).group(1))
 assert pdf[offset:offset+4]==b"xref"
 for i,m in enumerate(re.findall(rb"^(\d{10}) 00000 n ",pdf,re.M),1):
     assert pdf[int(m):].startswith(str(i).encode()+b" 0 obj")
-assert b"/Count 5" in pdf
+assert b"/Count 11" in pdf
 assert (ROOT/"blueprint-exemple.html").is_file()
 print("PDF structure OK; calculations and local landing links OK.")
