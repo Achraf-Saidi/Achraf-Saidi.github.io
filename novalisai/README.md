@@ -10,11 +10,11 @@ python3 qa/advisory-check.py
 python3 -m http.server 8080
 ```
 
-Open http://localhost:8080/ from the novalisai directory. The new landing pages are rendered from `advisory-template.html`, `advisory-copy.json`, `advisory-config.json` and `advisory.py`. For landing pages alone: `python3 advisory.py`. Use `--site-url https://www.novalisai.com` when preparing the production copy. Canonicals and language alternatives are generated accordingly. The legacy pages and applications remain in place, including the legal pages, demos and Novalis OS.
+Open http://localhost:8080/ from the novalisai directory. The new landing pages are rendered from `advisory-template.html`, `advisory-copy.json`, `advisory-config.json`, `advisory-intake.json` and `advisory.py`. For landing pages alone: `python3 advisory.py`. Use `--site-url https://www.novalisai.com` when preparing the production copy. Canonicals and language alternatives are generated accordingly. The legacy pages and applications remain in place, including the legal pages, demos and Novalis OS.
 
 The freely accessible French demonstration `blueprint-exemple.html` and its five-page PDF contain synthetic data, not a client engagement. Update the web report and PDF together if their assumptions change.
 
-The contact CTA opens a mail client; it does not pretend to book a meeting or register a lead. The portal link is retained. The historical CRM integration was not changed.
+The advisory home reuses the established multilingual intake, private request tracking and optional one-hour booking slots. The production API configuration determines availability; on the GitHub preview the email and phone links remain available. No request is marked as received before server acknowledgement. The backend and Novalis OS are unchanged.
 
 ## Validation
 
@@ -22,7 +22,7 @@ The new GitHub workflow builds the advisory landing pages, checks local links, t
 
 ## Deployment
 
-The GitHub Pages copy and www.novalisai.com are separate deployments. No VPS configuration is changed by a Git commit. Use the actual document root after checking the reverse proxy and current service configuration. Do not copy the repository root or replace the Novalis OS service. Keep a rollback copy, publish only the site files, and verify contact, HTTPS, languages and portal link on the public domain.
+The GitHub Pages copy and www.novalisai.com are separate deployments. No VPS configuration is changed by a Git commit. A public-only deployment operator is provided at `novalis-os/deploy/safe-advisory-rollout.py`: pass a pinned commit, first without `--publish` for preparation, then with `--publish` for an atomic public release and verification. It requires the existing `/var/www/novalis-ai/current` symlink layout and an authorized VPS shell. Use the actual document root after checking the reverse proxy and current service configuration. Do not copy the repository root or replace the Novalis OS service. Keep a rollback copy, publish only the site files, and verify contact, HTTPS, languages and portal link on the public domain.
 
 Legal information and the description of team qualifications should be checked against the company's records before commercial launch. Translations are editorial versions, not professionally certified translations.
 
