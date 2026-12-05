@@ -1,0 +1,158 @@
+{
+  "fr": {
+    "form": "<div class=\"intake-card\"><form id=\"contact-form\" novalidate><div class=\"form-progress\"><span id=\"contact-step-label\">01 · Votre besoin</span><span aria-hidden=\"true\">01 <i>/ 02</i></span></div><div class=\"honeypot\" aria-hidden=\"true\"><label for=\"contact-website\">Website</label><input id=\"contact-website\" name=\"website\" autocomplete=\"off\" tabindex=\"-1\"></div><fieldset id=\"contact-step-0\"><legend class=\"sr-only\">01 · Votre besoin</legend><div class=\"field\"><label for=\"contact-need\">Votre besoin</label><select id=\"contact-need\" name=\"need\" required><option value=\"\">Sélectionnez un sujet</option><option>Diagnostic des processus</option><option>Stratégie technologique</option><option>Novalis Blueprint</option><option>IA &amp; automatisation</option><option>Données &amp; aide à la décision</option><option>Intégration &amp; développement</option><option>Je souhaite en discuter</option></select></div><div class=\"field\"><label for=\"contact-message\">Parlez-nous de votre situation</label><textarea id=\"contact-message\" name=\"message\" rows=\"4\" required minlength=\"10\" maxlength=\"4000\" placeholder=\"Que faites-vous aujourd’hui ? Que souhaitez-vous améliorer ? Quels outils utilisez-vous déjà ?\"></textarea></div><div class=\"field\"><label for=\"contact-timing\">Quand ? · facultatif</label><select id=\"contact-timing\" name=\"timing\"><option value=\"\">À définir ensemble</option><option>Dès que possible</option><option>Dans 1 à 3 mois</option><option>Dans 3 à 6 mois</option><option>Je prépare le projet</option></select></div><button class=\"button form-wide\" type=\"button\" id=\"contact-next\">Continuer ↗</button></fieldset><fieldset id=\"contact-step-1\" hidden><legend class=\"sr-only\">02 · Votre contact</legend><div class=\"field-row\"><div class=\"field\"><label for=\"contact-name\">Votre nom</label><input id=\"contact-name\" name=\"name\" required autocomplete=\"name\" maxlength=\"100\"></div><div class=\"field\"><label for=\"contact-email\">E-mail professionnel</label><input id=\"contact-email\" name=\"email\" type=\"email\" required autocomplete=\"email\" maxlength=\"150\"></div></div><div class=\"field\"><label for=\"contact-company\">Entreprise <span>(facultatif)</span></label><input id=\"contact-company\" name=\"company\" autocomplete=\"organization\" maxlength=\"120\"></div><div id=\"booking-field\" class=\"field\" hidden><label for=\"booking-slot\">Demander mon échange d’une heure</label><select name=\"slot_id\" id=\"booking-slot\"><option value=\"\">À définir ensemble</option></select></div><label class=\"consent\"><input type=\"checkbox\" name=\"consent\" required><span>J’accepte que Novalis AI utilise ces informations pour répondre à ma demande. <a href=\"__PREFIX__fr/confidentialite/\">Confidentialité</a></span></label><div class=\"form-actions\"><button class=\"text-link\" type=\"button\" id=\"contact-back\">← Retour</button><button class=\"button\" id=\"contact-submit\" type=\"submit\" disabled>Connexion au service…</button></div></fieldset><p class=\"form-note\">Une référence et un lien privé de suivi sont affichés après réception.</p><p id=\"contact-status\" role=\"status\" aria-live=\"polite\"></p><button class=\"text-link\" type=\"button\" id=\"contact-retry\" hidden>Réessayer la connexion ↗</button></form><section id=\"contact-confirmation\" hidden tabindex=\"-1\" aria-labelledby=\"confirmation-title\"><span class=\"success-mark\" aria-hidden=\"true\">✓</span><h3 id=\"confirmation-title\">C’est bien reçu.</h3><p>Votre demande est enregistrée dans Novalis OS. Conservez votre lien privé pour suivre les prochaines étapes. Notre équipe vous recontactera pour organiser l’échange.</p><span class=\"eyebrow\">Votre référence</span><strong class=\"request-reference\" id=\"request-reference\"></strong><p id=\"confirmation-booking\" hidden></p><a class=\"button form-wide\" id=\"request-tracking\" href=\"__PREFIX__fr/suivi/\">Ouvrir mon suivi ↗</a><button class=\"text-link\" type=\"button\" id=\"copy-tracking\">Copier mon lien privé ↗</button><input id=\"tracking-url\" readonly aria-label=\"Ouvrir mon suivi\" hidden><p id=\"tracking-copy-status\" role=\"status\"></p><p class=\"small-copy\" id=\"confirmation-save-note\">Lien privé enregistré sur cet appareil. Vous pouvez aussi retrouver l’étape générale avec votre référence et votre e-mail.</p><button class=\"text-link\" id=\"new-request\" type=\"button\">Une autre demande ↗</button></section><noscript><p><a href=\"mailto:contact@novalisai.com\">contact@novalisai.com</a></p></noscript></div>",
+    "premium": {
+      "contact_step": [
+        "01 · Votre besoin",
+        "02 · Votre contact"
+      ],
+      "send": "Envoyer ma demande",
+      "loading": "Connexion au service…",
+      "saved_open": "Ouvrir le suivi privé",
+      "track_states": [
+        "Reçue",
+        "En cours d’étude",
+        "Prise de contact",
+        "Proposition",
+        "Projet ouvert",
+        "Clôturée"
+      ],
+      "lookup_result": "Étape générale de votre demande",
+      "lookup_missing": "Aucune demande trouvée avec ces informations. Vérifiez la référence et l’e-mail.",
+      "lookup_limited": "Trop de tentatives. Réessayez dans 15 minutes.",
+      "lookup_error": "Le service est indisponible. Vos champs sont conservés ; réessayez.",
+      "unavailable": "Le service de demande est momentanément indisponible. Réessayez ou écrivez à contact@novalisai.com.",
+      "track_error": "Le statut ne peut pas être chargé pour le moment. Réessayez.",
+      "sending": "Envoi en cours…",
+      "save_note": "Lien privé enregistré sur cet appareil. Vous pouvez aussi retrouver l’étape générale avec votre référence et votre e-mail.",
+      "save_fallback": "Ce navigateur ne permet pas de conserver le lien. Copiez-le, ou retrouvez l’étape générale avec votre référence et votre e-mail.",
+      "booking_confirmed": "Votre échange d’une heure est réservé :",
+      "uncertain": "La réception doit être vérifiée. Réessayez avec les mêmes informations pour éviter une demande en double.",
+      "failure": "L’envoi n’est pas confirmé. Vos informations sont conservées dans le formulaire. Réessayez ; si le problème persiste, écrivez-nous.",
+      "copied": "Lien copié.",
+      "copy_failed": "Sélectionnez le lien pour le conserver.",
+      "track_empty": "Vous avez fermé ou perdu votre lien ? Retrouvez l’étape générale avec votre référence et l’e-mail utilisé lors de la demande.",
+      "track_copy": "Vous avez fermé ou perdu votre lien ? Retrouvez l’étape générale avec votre référence et l’e-mail utilisé lors de la demande.",
+      "project_ready": "Votre projet a été ouvert. Votre interlocuteur vous communiquera votre accès personnel à Novalis OS.",
+      "track_expired": "Ce lien est introuvable ou expiré. Retrouvez l’étape générale avec votre référence et votre e-mail ci-dessous."
+    },
+    "track": "Suivre une demande ↗"
+  },
+  "en": {
+    "form": "<div class=\"intake-card\"><form id=\"contact-form\" novalidate><div class=\"form-progress\"><span id=\"contact-step-label\">01 · Your need</span><span aria-hidden=\"true\">01 <i>/ 02</i></span></div><div class=\"honeypot\" aria-hidden=\"true\"><label for=\"contact-website\">Website</label><input id=\"contact-website\" name=\"website\" autocomplete=\"off\" tabindex=\"-1\"></div><fieldset id=\"contact-step-0\"><legend class=\"sr-only\">01 · Your need</legend><div class=\"field\"><label for=\"contact-need\">What you need</label><select id=\"contact-need\" name=\"need\" required><option value=\"\">Select a topic</option><option>Process assessment</option><option>Technology strategy</option><option>Novalis Blueprint</option><option>AI &amp; automation</option><option>Data &amp; decision support</option><option>Integration &amp; engineering</option><option>I would like to discuss</option></select></div><div class=\"field\"><label for=\"contact-message\">Tell us about your situation</label><textarea id=\"contact-message\" name=\"message\" rows=\"4\" required minlength=\"10\" maxlength=\"4000\" placeholder=\"What do you do today? What would you like to improve? Which tools do you already use?\"></textarea></div><div class=\"field\"><label for=\"contact-timing\">When? · optional</label><select id=\"contact-timing\" name=\"timing\"><option value=\"\">Let’s define it together</option><option>As soon as possible</option><option>In 1–3 months</option><option>In 3–6 months</option><option>Planning ahead</option></select></div><button class=\"button form-wide\" type=\"button\" id=\"contact-next\">Continue ↗</button></fieldset><fieldset id=\"contact-step-1\" hidden><legend class=\"sr-only\">02 · Your contact</legend><div class=\"field-row\"><div class=\"field\"><label for=\"contact-name\">Your name</label><input id=\"contact-name\" name=\"name\" required autocomplete=\"name\" maxlength=\"100\"></div><div class=\"field\"><label for=\"contact-email\">Work email</label><input id=\"contact-email\" name=\"email\" type=\"email\" required autocomplete=\"email\" maxlength=\"150\"></div></div><div class=\"field\"><label for=\"contact-company\">Company <span>(optional)</span></label><input id=\"contact-company\" name=\"company\" autocomplete=\"organization\" maxlength=\"120\"></div><div id=\"booking-field\" class=\"field\" hidden><label for=\"booking-slot\">Request my one-hour conversation</label><select name=\"slot_id\" id=\"booking-slot\"><option value=\"\">Let’s define it together</option></select></div><label class=\"consent\"><input type=\"checkbox\" name=\"consent\" required><span>I agree that Novalis AI may use this information to respond to my enquiry. <a href=\"__PREFIX__en/confidentialite/\">Privacy</a></span></label><div class=\"form-actions\"><button class=\"text-link\" type=\"button\" id=\"contact-back\">← Back</button><button class=\"button\" id=\"contact-submit\" type=\"submit\" disabled>Connecting to the service…</button></div></fieldset><p class=\"form-note\">A reference and a private tracking link appear after receipt.</p><p id=\"contact-status\" role=\"status\" aria-live=\"polite\"></p><button class=\"text-link\" type=\"button\" id=\"contact-retry\" hidden>Retry connection ↗</button></form><section id=\"contact-confirmation\" hidden tabindex=\"-1\" aria-labelledby=\"confirmation-title\"><span class=\"success-mark\" aria-hidden=\"true\">✓</span><h3 id=\"confirmation-title\">Safely received.</h3><p>Your request is registered in Novalis OS. Keep your private link to follow the next steps. Our team will contact you to arrange the conversation.</p><span class=\"eyebrow\">Your reference</span><strong class=\"request-reference\" id=\"request-reference\"></strong><p id=\"confirmation-booking\" hidden></p><a class=\"button form-wide\" id=\"request-tracking\" href=\"__PREFIX__en/suivi/\">Open my tracking page ↗</a><button class=\"text-link\" type=\"button\" id=\"copy-tracking\">Copy my private link ↗</button><input id=\"tracking-url\" readonly aria-label=\"Open my tracking page\" hidden><p id=\"tracking-copy-status\" role=\"status\"></p><p class=\"small-copy\" id=\"confirmation-save-note\">Private link saved on this device. You can also check the general stage with your reference and email.</p><button class=\"text-link\" id=\"new-request\" type=\"button\">Another request ↗</button></section><noscript><p><a href=\"mailto:contact@novalisai.com\">contact@novalisai.com</a></p></noscript></div>",
+    "premium": {
+      "contact_step": [
+        "01 · Your need",
+        "02 · Your contact"
+      ],
+      "send": "Send my request",
+      "loading": "Connecting to the service…",
+      "saved_open": "Open private tracking",
+      "track_states": [
+        "Received",
+        "Under review",
+        "Contact",
+        "Proposal",
+        "Project opened",
+        "Closed"
+      ],
+      "lookup_result": "Your request at a glance",
+      "lookup_missing": "No request matches those details. Check the reference and email.",
+      "lookup_limited": "Too many attempts. Try again in 15 minutes.",
+      "lookup_error": "The service is unavailable. Your entries are kept; please try again.",
+      "unavailable": "The request service is temporarily unavailable. Retry or email contact@novalisai.com.",
+      "track_error": "The status cannot be loaded right now. Please retry.",
+      "sending": "Sending…",
+      "save_note": "Private link saved on this device. You can also check the general stage with your reference and email.",
+      "save_fallback": "This browser could not save the link. Copy it, or check the general stage with your reference and email.",
+      "booking_confirmed": "Your one-hour conversation is booked:",
+      "uncertain": "Receipt needs to be checked. Retry with the same information to avoid a duplicate request.",
+      "failure": "Receipt is not confirmed. Your information remains in the form. Retry or email us if the problem continues.",
+      "copied": "Link copied.",
+      "copy_failed": "Select the link to keep it.",
+      "track_empty": "Closed or lost your link? Check the general stage using your reference and the email you used for your request.",
+      "track_copy": "Closed or lost your link? Check the general stage using your reference and the email you used for your request.",
+      "project_ready": "Your project has been opened. Your contact will provide your personal Novalis OS access.",
+      "track_expired": "This link was not found or has expired. Check the general stage using your reference and email below."
+    },
+    "track": "Track a request ↗"
+  },
+  "nl": {
+    "form": "<div class=\"intake-card\"><form id=\"contact-form\" novalidate><div class=\"form-progress\"><span id=\"contact-step-label\">01 · Uw behoefte</span><span aria-hidden=\"true\">01 <i>/ 02</i></span></div><div class=\"honeypot\" aria-hidden=\"true\"><label for=\"contact-website\">Website</label><input id=\"contact-website\" name=\"website\" autocomplete=\"off\" tabindex=\"-1\"></div><fieldset id=\"contact-step-0\"><legend class=\"sr-only\">01 · Uw behoefte</legend><div class=\"field\"><label for=\"contact-need\">Uw behoefte</label><select id=\"contact-need\" name=\"need\" required><option value=\"\">Kies een onderwerp</option><option>Procesanalyse</option><option>Technologiestrategie</option><option>Novalis Blueprint</option><option>AI &amp; automatisering</option><option>Data &amp; beslissingsondersteuning</option><option>Integratie &amp; ontwikkeling</option><option>Ik wil dit graag bespreken</option></select></div><div class=\"field\"><label for=\"contact-message\">Vertel ons over uw situatie</label><textarea id=\"contact-message\" name=\"message\" rows=\"4\" required minlength=\"10\" maxlength=\"4000\" placeholder=\"Hoe werkt u vandaag? Wat wilt u verbeteren? Welke tools gebruikt u al?\"></textarea></div><div class=\"field\"><label for=\"contact-timing\">Wanneer? · optioneel</label><select id=\"contact-timing\" name=\"timing\"><option value=\"\">Samen te bepalen</option><option>Zo snel mogelijk</option><option>Binnen 1–3 maanden</option><option>Binnen 3–6 maanden</option><option>Ik bereid het project voor</option></select></div><button class=\"button form-wide\" type=\"button\" id=\"contact-next\">Verder ↗</button></fieldset><fieldset id=\"contact-step-1\" hidden><legend class=\"sr-only\">02 · Uw contact</legend><div class=\"field-row\"><div class=\"field\"><label for=\"contact-name\">Uw naam</label><input id=\"contact-name\" name=\"name\" required autocomplete=\"name\" maxlength=\"100\"></div><div class=\"field\"><label for=\"contact-email\">Professioneel e-mailadres</label><input id=\"contact-email\" name=\"email\" type=\"email\" required autocomplete=\"email\" maxlength=\"150\"></div></div><div class=\"field\"><label for=\"contact-company\">Bedrijf <span>(optioneel)</span></label><input id=\"contact-company\" name=\"company\" autocomplete=\"organization\" maxlength=\"120\"></div><div id=\"booking-field\" class=\"field\" hidden><label for=\"booking-slot\">Mijn gesprek van één uur aanvragen</label><select name=\"slot_id\" id=\"booking-slot\"><option value=\"\">Samen te bepalen</option></select></div><label class=\"consent\"><input type=\"checkbox\" name=\"consent\" required><span>Ik ga ermee akkoord dat Novalis AI deze informatie gebruikt om mijn aanvraag te beantwoorden. <a href=\"__PREFIX__nl/confidentialite/\">Privacy</a></span></label><div class=\"form-actions\"><button class=\"text-link\" type=\"button\" id=\"contact-back\">← Terug</button><button class=\"button\" id=\"contact-submit\" type=\"submit\" disabled>Verbinding maken…</button></div></fieldset><p class=\"form-note\">Na ontvangst verschijnen een referentie en een privévolglink.</p><p id=\"contact-status\" role=\"status\" aria-live=\"polite\"></p><button class=\"text-link\" type=\"button\" id=\"contact-retry\" hidden>Verbinding opnieuw proberen ↗</button></form><section id=\"contact-confirmation\" hidden tabindex=\"-1\" aria-labelledby=\"confirmation-title\"><span class=\"success-mark\" aria-hidden=\"true\">✓</span><h3 id=\"confirmation-title\">Goed ontvangen.</h3><p>Uw aanvraag staat in Novalis OS. Bewaar de privélink om de volgende stappen te volgen. Ons team neemt contact op voor het gesprek.</p><span class=\"eyebrow\">Uw referentie</span><strong class=\"request-reference\" id=\"request-reference\"></strong><p id=\"confirmation-booking\" hidden></p><a class=\"button form-wide\" id=\"request-tracking\" href=\"__PREFIX__nl/suivi/\">Mijn aanvraag volgen ↗</a><button class=\"text-link\" type=\"button\" id=\"copy-tracking\">Mijn privélink kopiëren ↗</button><input id=\"tracking-url\" readonly aria-label=\"Mijn aanvraag volgen\" hidden><p id=\"tracking-copy-status\" role=\"status\"></p><p class=\"small-copy\" id=\"confirmation-save-note\">Privélink opgeslagen op dit apparaat. Met uw referentie en e-mailadres kunt u ook de algemene fase bekijken.</p><button class=\"text-link\" id=\"new-request\" type=\"button\">Nog een aanvraag ↗</button></section><noscript><p><a href=\"mailto:contact@novalisai.com\">contact@novalisai.com</a></p></noscript></div>",
+    "premium": {
+      "contact_step": [
+        "01 · Uw behoefte",
+        "02 · Uw contact"
+      ],
+      "send": "Mijn aanvraag versturen",
+      "loading": "Verbinding maken…",
+      "saved_open": "Privéopvolging openen",
+      "track_states": [
+        "Ontvangen",
+        "In beoordeling",
+        "Contact",
+        "Voorstel",
+        "Project geopend",
+        "Afgesloten"
+      ],
+      "lookup_result": "Huidige fase van uw aanvraag",
+      "lookup_missing": "Geen aanvraag gevonden. Controleer de referentie en het e-mailadres.",
+      "lookup_limited": "Te veel pogingen. Probeer over 15 minuten opnieuw.",
+      "lookup_error": "De dienst is niet beschikbaar. Uw invoer blijft behouden; probeer opnieuw.",
+      "unavailable": "De aanvraagdienst is tijdelijk niet beschikbaar. Probeer opnieuw of mail contact@novalisai.com.",
+      "track_error": "De status kan nu niet worden geladen. Probeer opnieuw.",
+      "sending": "Wordt verstuurd…",
+      "save_note": "Privélink opgeslagen op dit apparaat. Met uw referentie en e-mailadres kunt u ook de algemene fase bekijken.",
+      "save_fallback": "Deze browser kon de link niet opslaan. Kopieer hem, of bekijk de algemene fase met uw referentie en e-mailadres.",
+      "booking_confirmed": "Uw gesprek van één uur is geboekt:",
+      "uncertain": "Ontvangst moet worden gecontroleerd. Probeer met dezelfde informatie om een dubbele aanvraag te vermijden.",
+      "failure": "Ontvangst is niet bevestigd. Uw informatie blijft in het formulier. Probeer opnieuw of mail ons.",
+      "copied": "Link gekopieerd.",
+      "copy_failed": "Selecteer de link om die te bewaren.",
+      "track_empty": "Link gesloten of kwijt? Bekijk de algemene fase met uw referentie en het e-mailadres van uw aanvraag.",
+      "track_copy": "Link gesloten of kwijt? Bekijk de algemene fase met uw referentie en het e-mailadres van uw aanvraag.",
+      "project_ready": "Uw project is geopend. Uw contactpersoon bezorgt uw persoonlijke toegang tot Novalis OS.",
+      "track_expired": "Deze link is niet gevonden of verlopen. Bekijk hieronder de algemene fase met uw referentie en e-mailadres."
+    },
+    "track": "Een aanvraag volgen ↗"
+  },
+  "de": {
+    "form": "<div class=\"intake-card\"><form id=\"contact-form\" novalidate><div class=\"form-progress\"><span id=\"contact-step-label\">01 · Ihr Bedarf</span><span aria-hidden=\"true\">01 <i>/ 02</i></span></div><div class=\"honeypot\" aria-hidden=\"true\"><label for=\"contact-website\">Website</label><input id=\"contact-website\" name=\"website\" autocomplete=\"off\" tabindex=\"-1\"></div><fieldset id=\"contact-step-0\"><legend class=\"sr-only\">01 · Ihr Bedarf</legend><div class=\"field\"><label for=\"contact-need\">Ihr Anliegen</label><select id=\"contact-need\" name=\"need\" required><option value=\"\">Thema auswählen</option><option>Prozessanalyse</option><option>Technologiestrategie</option><option>Novalis Blueprint</option><option>KI &amp; Automatisierung</option><option>Daten &amp; Entscheidungsunterstützung</option><option>Integration &amp; Entwicklung</option><option>Ich möchte dies besprechen</option></select></div><div class=\"field\"><label for=\"contact-message\">Beschreiben Sie Ihre Situation</label><textarea id=\"contact-message\" name=\"message\" rows=\"4\" required minlength=\"10\" maxlength=\"4000\" placeholder=\"Wie arbeiten Sie heute? Was möchten Sie verbessern? Welche Werkzeuge nutzen Sie bereits?\"></textarea></div><div class=\"field\"><label for=\"contact-timing\">Wann? · optional</label><select id=\"contact-timing\" name=\"timing\"><option value=\"\">Gemeinsam festlegen</option><option>So bald wie möglich</option><option>In 1–3 Monaten</option><option>In 3–6 Monaten</option><option>Ich plane das Projekt</option></select></div><button class=\"button form-wide\" type=\"button\" id=\"contact-next\">Weiter ↗</button></fieldset><fieldset id=\"contact-step-1\" hidden><legend class=\"sr-only\">02 · Ihr Kontakt</legend><div class=\"field-row\"><div class=\"field\"><label for=\"contact-name\">Ihr Name</label><input id=\"contact-name\" name=\"name\" required autocomplete=\"name\" maxlength=\"100\"></div><div class=\"field\"><label for=\"contact-email\">Geschäftliche E-Mail</label><input id=\"contact-email\" name=\"email\" type=\"email\" required autocomplete=\"email\" maxlength=\"150\"></div></div><div class=\"field\"><label for=\"contact-company\">Unternehmen <span>(optional)</span></label><input id=\"contact-company\" name=\"company\" autocomplete=\"organization\" maxlength=\"120\"></div><div id=\"booking-field\" class=\"field\" hidden><label for=\"booking-slot\">Mein einstündiges Gespräch anfragen</label><select name=\"slot_id\" id=\"booking-slot\"><option value=\"\">Gemeinsam festlegen</option></select></div><label class=\"consent\"><input type=\"checkbox\" name=\"consent\" required><span>Ich stimme zu, dass Novalis AI diese Informationen zur Beantwortung meiner Anfrage verwendet. <a href=\"__PREFIX__de/confidentialite/\">Datenschutz</a></span></label><div class=\"form-actions\"><button class=\"text-link\" type=\"button\" id=\"contact-back\">← Zurück</button><button class=\"button\" id=\"contact-submit\" type=\"submit\" disabled>Verbindung wird aufgebaut…</button></div></fieldset><p class=\"form-note\">Nach Eingang erscheinen eine Referenz und ein privater Statuslink.</p><p id=\"contact-status\" role=\"status\" aria-live=\"polite\"></p><button class=\"text-link\" type=\"button\" id=\"contact-retry\" hidden>Verbindung erneut versuchen ↗</button></form><section id=\"contact-confirmation\" hidden tabindex=\"-1\" aria-labelledby=\"confirmation-title\"><span class=\"success-mark\" aria-hidden=\"true\">✓</span><h3 id=\"confirmation-title\">Gut angekommen.</h3><p>Ihre Anfrage ist in Novalis OS erfasst. Bewahren Sie Ihren privaten Link für die nächsten Schritte auf. Unser Team meldet sich für das Gespräch.</p><span class=\"eyebrow\">Ihre Referenz</span><strong class=\"request-reference\" id=\"request-reference\"></strong><p id=\"confirmation-booking\" hidden></p><a class=\"button form-wide\" id=\"request-tracking\" href=\"__PREFIX__de/suivi/\">Meinen Status öffnen ↗</a><button class=\"text-link\" type=\"button\" id=\"copy-tracking\">Privaten Link kopieren ↗</button><input id=\"tracking-url\" readonly aria-label=\"Meinen Status öffnen\" hidden><p id=\"tracking-copy-status\" role=\"status\"></p><p class=\"small-copy\" id=\"confirmation-save-note\">Privater Link auf diesem Gerät gespeichert. Mit Referenz und E-Mail-Adresse können Sie auch die allgemeine Phase prüfen.</p><button class=\"text-link\" id=\"new-request\" type=\"button\">Weitere Anfrage ↗</button></section><noscript><p><a href=\"mailto:contact@novalisai.com\">contact@novalisai.com</a></p></noscript></div>",
+    "premium": {
+      "contact_step": [
+        "01 · Ihr Bedarf",
+        "02 · Ihr Kontakt"
+      ],
+      "send": "Meine Anfrage senden",
+      "loading": "Verbindung wird aufgebaut…",
+      "saved_open": "Private Verfolgung öffnen",
+      "track_states": [
+        "Eingegangen",
+        "In Prüfung",
+        "Kontaktaufnahme",
+        "Angebot",
+        "Projekt eröffnet",
+        "Abgeschlossen"
+      ],
+      "lookup_result": "Aktuelle Phase Ihrer Anfrage",
+      "lookup_missing": "Keine passende Anfrage gefunden. Prüfen Sie Referenz und E-Mail-Adresse.",
+      "lookup_limited": "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen.",
+      "lookup_error": "Der Dienst ist nicht verfügbar. Ihre Eingaben bleiben erhalten; versuchen Sie es erneut.",
+      "unavailable": "Der Anfragedienst ist vorübergehend nicht verfügbar. Erneut versuchen oder contact@novalisai.com schreiben.",
+      "track_error": "Der Status kann gerade nicht geladen werden. Bitte erneut versuchen.",
+      "sending": "Wird gesendet…",
+      "save_note": "Privater Link auf diesem Gerät gespeichert. Mit Referenz und E-Mail-Adresse können Sie auch die allgemeine Phase prüfen.",
+      "save_fallback": "Dieser Browser konnte den Link nicht speichern. Kopieren Sie ihn oder prüfen Sie die allgemeine Phase mit Referenz und E-Mail-Adresse.",
+      "booking_confirmed": "Ihr einstündiges Gespräch ist reserviert:",
+      "uncertain": "Der Eingang muss geprüft werden. Wiederholen Sie die Anfrage mit denselben Angaben, um ein Duplikat zu vermeiden.",
+      "failure": "Der Eingang ist nicht bestätigt. Ihre Angaben bleiben im Formular. Versuchen Sie es erneut oder schreiben Sie uns.",
+      "copied": "Link kopiert.",
+      "copy_failed": "Wählen Sie den Link aus, um ihn aufzubewahren.",
+      "track_empty": "Link geschlossen oder verloren? Prüfen Sie die allgemeine Phase mit Ihrer Referenz und der E-Mail-Adresse Ihrer Anfrage.",
+      "track_copy": "Link geschlossen oder verloren? Prüfen Sie die allgemeine Phase mit Ihrer Referenz und der E-Mail-Adresse Ihrer Anfrage.",
+      "project_ready": "Ihr Projekt wurde eröffnet. Ihr Ansprechpartner stellt Ihren persönlichen Zugang zu Novalis OS bereit.",
+      "track_expired": "Dieser Link wurde nicht gefunden oder ist abgelaufen. Prüfen Sie unten die allgemeine Phase mit Referenz und E-Mail-Adresse."
+    },
+    "track": "Anfrage verfolgen ↗"
+  }
+}

@@ -39,8 +39,11 @@ jobs:
         env:
           NOVALIS_JSDOM_MODULE: ${{ github.workspace }}/novalisai/qa/node_modules/jsdom
         run: |
+          python novalisai/qa/advisory-check.py
+          python novalisai/build.py --legacy-home
           node novalisai/qa/premium.cjs
           node novalisai/qa/engineering.cjs
+          python novalisai/build.py
           node novalis-os/tests/ui.cjs
           node novalis-os/tests/payments-ui.cjs
           node novalis-os/tests/documents-ui.cjs
